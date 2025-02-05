@@ -15,6 +15,7 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 * [Legends Compat Check mod](https://github.com/Battle-Brothers-Legends/Legends-compat-check) - follow the mod instructions
 * [Compatibility document](https://docs.google.com/spreadsheets/d/1TVudYJBl65IvFnF8j8yMuU2Ij5OY9ig7kl8tYO3Waqo/edit?gid=0#gid=0) - this is being phased out by the Legends Compat Check mod, but it might prove helpful to find compatible mods faster
 * [Official Legends Mod Discord](https://discord.gg/a9MmzEDhE8) - If you enjoy chatting about Battle Brothers and the Legends Mod, receive fast bug support and have access to our collection of submods - join the discord.
+* [Official Legends Wiki](https://legendmod.fandom.com/wiki/Legendmod_Wiki)
 
 ## Overview of features
 
