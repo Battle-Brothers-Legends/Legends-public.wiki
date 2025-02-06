@@ -28,3 +28,9 @@ The subject of recommended mods is entirely subjective but we have a good select
 * [Clever Recruiter](https://www.nexusmods.com/battlebrothers/mods/549)
 * [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 * [Autopilot New](https://www.nexusmods.com/battlebrothers/mods/675)
+
+## Others
+* [Item Spawner](https://www.nexusmods.com/battlebrothers/mods/583)
+* [Elite Few](https://www.nexusmods.com/battlebrothers/mods/583)
+* [World Editor](https://www.nexusmods.com/battlebrothers/mods/538)
+* [Find Legendary Maps](https://www.nexusmods.com/battlebrothers/mods/790)
