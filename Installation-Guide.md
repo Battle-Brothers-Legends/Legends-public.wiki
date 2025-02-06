@@ -39,3 +39,4 @@
 * I would suggest completely avoiding mods that have not been updated since or are older than **03.2022**. Mods which do **not** require Mod Hooks or Modern Hooks are almost always not compatible.
 * [Legends Compat Check Mod](https://github.com/Battle-Brothers-Legends/Legends-compat-check/)
 * [Legends Compatibility Document](https://docs.google.com/spreadsheets/d/1TVudYJBl65IvFnF8j8yMuU2Ij5OY9ig7kl8tYO3Waqo/edit?gid=0#gid=0)
+* [Recommended Mods](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Recommended-Mods)
