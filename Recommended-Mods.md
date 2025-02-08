@@ -9,7 +9,7 @@ The subject of recommended mods is entirely subjective but we have a good select
 
 ## Content Mods
 * [RotU](https://discord.gg/uVaDEys6rh) - navigate to their discord for info
-* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new mod based on the original Sellswords on nexus, now just a submod of Legends with no other dependencies (CURRENTLY INCOMPATIBLE WITH v19+, USE [v18.2.7](https://github.com/Battle-Brothers-Legends/Legends-Bugs/releases/tag/18.2.7) instead)
+* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new mod based on the original Sellswords on nexus, now just a submod of Legends with no other dependencies
 * [NgGH's Magic Concepts](https://github.com/NgGH707/NgGH-Magic-Origins-Mod/)
 * [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 * [Camps and Artifacts Reworked](https://www.nexusmods.com/battlebrothers/mods/678)
