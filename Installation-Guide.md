@@ -2,7 +2,7 @@
 
 ## Necessary mods to run Legends
 
-* [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/19.0.17)
+* [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases)
 * [MSU](https://www.nexusmods.com/battlebrothers/mods/479)
 * [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
 
