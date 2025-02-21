@@ -31,6 +31,6 @@ The subject of recommended mods is entirely subjective but we have a good select
 
 ## Others
 * [Item Spawner](https://www.nexusmods.com/battlebrothers/mods/583)
-* [Elite Few](https://www.nexusmods.com/battlebrothers/mods/583)
+* [Elite Few](https://www.nexusmods.com/battlebrothers/mods/665)
 * [World Editor](https://www.nexusmods.com/battlebrothers/mods/538)
 * [Find Legendary Maps](https://www.nexusmods.com/battlebrothers/mods/790)
