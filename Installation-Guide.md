@@ -1,5 +1,15 @@
 # Installation Guide
 
+## WARNING ##
+
+Legends is currently not compatible with 15.1.4 update for Battle Brothers out on 20.03.2025. We're in the middle of updating the mod and we'll be compat with 19.1.
+
+For now use the Beta version 15.0 for Battle Brothers and the mod will work:
+![image](https://github.com/user-attachments/assets/db9ccadb-a25e-45c6-9ecc-bdd32db49a90)
+
+![image](https://github.com/user-attachments/assets/529f0546-3e44-4440-99ef-261ab6587c21)
+
+
 ## Necessary mods to run Legends
 
 * [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases)
