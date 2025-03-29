@@ -17,7 +17,7 @@
 * Never unzip your mods. No mods for Battle Brothers are supposed to be unzipped.
 * Place the required mods in your `Battle Brothers/data` folder as shown in the screenshot below:
 
-![image](https://github.com/user-attachments/assets/e9bccfbe-d76c-4e98-8296-6be37933f94c)
+![image](https://github.com/user-attachments/assets/37787382-d112-4c63-b82b-ef2f7d42b366)
 * That's all. If you have followed the steps you're ready to play, but we would strongly suggest you check the additional information below.
 
 ## Basic Troubleshooting
