@@ -20,6 +20,11 @@
 ![image](https://github.com/user-attachments/assets/37787382-d112-4c63-b82b-ef2f7d42b366)
 * That's all. If you have followed the steps you're ready to play, but we would strongly suggest you check the additional information below.
 
+## Updating Legends
+* We strongly suggest you always update to latest legends versions unless you're playing submods which don't allow it or you're wrapping up a run. Subsequent versions contain bug fixes which might save your run from the dreaded save corruption.
+* Builds marked as `Save Compatible` at the top of the release description mean that you can update to them without needing to start a new run. We test these extensively so they don't lead to a corrupted save, but accidents may happen and we apologize in advance.
+* As of 19.1.0 Legends has what we call a split build. Assets and Code are in separate zip files which allows us to very rarely update the art where the bulk of the mod is. As a result you only need to download and replace the file that looks like `mod_legends-19.1.0.zip` unless the asset file is included in the release. 
+
 ## Basic Troubleshooting
 * This list isn't a pick and choose (unless something doesn't apply to you). Go through it so you have a good experience.
 * Make sure the game is whitelisted in your antivirus as suggested by Overhype.
