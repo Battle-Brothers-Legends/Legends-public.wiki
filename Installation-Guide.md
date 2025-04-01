@@ -21,8 +21,10 @@
 * That's all. If you have followed the steps you're ready to play, but we would strongly suggest you check the additional information below.
 
 ## Updating Legends
-* We strongly suggest you always update to latest legends versions unless you're playing submods which don't allow it or you're wrapping up a run. Subsequent versions contain bug fixes which might save your run from the dreaded save corruption.
+* We strongly suggest you always update to latest legends versions unless you're playing submods which don't allow it, the next version is marked as not save compatible or you're wrapping up a run. Subsequent versions contain bug fixes which might save your run from the dreaded save corruption.
 * Builds marked as `Save Compatible` at the top of the release description mean that you can update to them without needing to start a new run. We test these extensively so they don't lead to a corrupted save, but accidents may happen and we apologize in advance.
+* As a general rule our versioning looks like X.Y.Z. X is a very big version and will always be save incompatible, Y is a major version and will usually be save incompatible and Z is a minor version which will be save compatible if not upgrading from a previous major version.
+> In example: Legends 19.1.0 is a major version update from 19.0.27 and you will need to start a new run, but updating from 19.1.1 to 19.1.7 is perfectly fine since it's a minor version update.
 * As of 19.1.0 Legends has what we call a split build. Assets and Code are in separate zip files which allows us to very rarely update the art where the bulk of the mod is. As a result you only need to download and replace the file that looks like `mod_legends-19.1.0.zip` unless the asset file is included in the release. 
 
 ## Basic Troubleshooting
