@@ -35,7 +35,7 @@
 ![image](https://github.com/user-attachments/assets/dc4215da-6727-4bfc-ab6e-f4f62d707d25)
 * Disable Microsoft One Drive, or at least make sure it's not active for Battle Brothers. This might prevent you from easily accessing your save games or your log which is necessary for us to debug. It might also lead to save game corruptions.
 * Delete any old savegames that you're not currently using. There seems to be an issue with persistence between your Battle Brothers campaigns which leads to a variety of issues. You can also of course move them to a separate folder as backup.
-* Find a memory extender. Battle Brothers is currently limited to use just 2GB of RAM which is barely enough for vanilla, but not enough for large mods like Legends. We have an option on our [discord](https://discord.gg/a9MmzEDhE8) for Steam. For GOG you can directly apply [The 4GB Patch](https://discord.gg/a9MmzEDhE8). Either way you can also use [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729).
+* Find a memory extender. Battle Brothers is currently limited to use just 2GB of RAM which is barely enough for vanilla, but not enough for large mods like Legends. For GOG you can directly apply [The 4GB Patch](https://discord.gg/a9MmzEDhE8). For both Steam and GOG you can use [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729).
 * If you have a **Radeon Video Card** make sure to set up your settings like below:
 
 ![image](https://github.com/user-attachments/assets/b14a9732-3dff-4942-8b4b-42d1b8bb57ee)
