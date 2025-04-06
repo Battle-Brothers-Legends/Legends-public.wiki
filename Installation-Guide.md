@@ -10,6 +10,10 @@
 
 ## How to install
 
+* Legends version 19.1 and beyond **ONLY** works with Vanilla 1.5.1 and above. We are not supporting old versions and make sure you're not on a beta channel before going forward.
+
+![image](https://github.com/user-attachments/assets/f7a8208b-c3a2-4991-9d89-f872fe21bda8)
+
 * Ensure the main Battle Brothers folder looks like below. Do **not** use it as a folder to place your unneeded mods. Mods placed here may still load with your regular mod list. This is how it's supposed to look like:
 
 ![image](https://github.com/user-attachments/assets/59ba1d7d-eded-44d2-80c0-2c30dbb91ea4)
