@@ -24,3 +24,7 @@
 * While previously the only solution was to rebuy the game on GoG and apply the 4GB patcher nowadays we have a few other options to increase the ram usage so you don't experience errors, stuttering or framerate issues.
 * Solution 1: Get and apply [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729), this works for both Steam and GoG.
 * Solution 2: If on Steam, apply [Steamless](https://github.com/atom0s/Steamless/releases/tag/v3.1.0.5) to your Battle Brothers exe and apply the [4GB Patch](https://ntcore.com/4gb-patch/). If on GoG directly apply [4GB Patch](https://ntcore.com/4gb-patch/) as GoG has no DRM.
+
+# Posting a Bug Report
+* Be it on our Discord or here on the Github Repo, when posting a Bug Report make sure you provide your log, located in `C:\Users\YourName\Documents\Battle Brothers\log.html`. This is a bare minimum, we're sadly not mind readers and need this to fix issues.
+* Screenshots and additional context or steps to reproduce is also very important and helpful.
