@@ -1,5 +1,5 @@
 # DISCLAIMER
-* Battle Brothers is a beloved game for us hence why we continue modding it. We do not appreciate piracy, will not support issues from users with a pirated game and we will kick you out of our spaces if we find you pirating. Buy the game and support Overhype.
+* Battle Brothers is a beloved game for us hence why we continue modding it. We do not appreciate piracy, will not support issues from users with a pirated game and we will kick you out of our spaces if we find you pirating. **Buy the game and support Overhype**.
 
 # Basic Troubleshooting
 * This list isn't a pick and choose (unless something doesn't apply to you). Go through it so you have a good experience.
