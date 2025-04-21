@@ -2,6 +2,7 @@
 
 ## Necessary mods to run Legends
 
+* You will need all the regular Battle Brothers dlcs to run Legends. Backer dlcs **are not required** 
 * [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases) - you need both files to run the mod - `mod_legends-19.1.0.zip` and `mod_legends-assets-19.1.0.zip`
 * [MSU](https://www.nexusmods.com/battlebrothers/mods/479)
 * [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
@@ -32,17 +33,7 @@
 * As of 19.1.0 Legends has what we call a split build. Assets and Code are in separate zip files which allows us to very rarely update the art where the bulk of the mod is. As a result you only need to download and replace the file that looks like `mod_legends-19.1.0.zip` unless the asset file is included in the release. 
 
 ## Basic Troubleshooting
-* This list isn't a pick and choose (unless something doesn't apply to you). Go through it so you have a good experience.
-* Make sure the game is whitelisted in your antivirus as suggested by Overhype.
-* Remove Steam Save Autocloud as shown below:
-
-![image](https://github.com/user-attachments/assets/dc4215da-6727-4bfc-ab6e-f4f62d707d25)
-* Disable Microsoft One Drive, or at least make sure it's not active for Battle Brothers. This might prevent you from easily accessing your save games or your log which is necessary for us to debug. It might also lead to save game corruptions.
-* Delete any old savegames that you're not currently using. There seems to be an issue with persistence between your Battle Brothers campaigns which leads to a variety of issues. You can also of course move them to a separate folder as backup.
-* Find a memory extender. Battle Brothers is currently limited to use just 2GB of RAM which is barely enough for vanilla, but not enough for large mods like Legends. For GOG you can directly apply [The 4GB Patch](https://discord.gg/a9MmzEDhE8). For both Steam and GOG you can use [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729).
-* If you have a **Radeon Video Card** make sure to set up your settings like below:
-
-![image](https://github.com/user-attachments/assets/b14a9732-3dff-4942-8b4b-42d1b8bb57ee)
+* We support our mod extensively and answer [Bug Reports](https://github.com/Battle-Brothers-Legends/Legends-public/issues) quite quickly, but before you post one have a read of our [Troubleshooting page](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Troubleshooting)
 
 ## Compatibility
 
