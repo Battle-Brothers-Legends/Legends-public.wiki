@@ -13,6 +13,7 @@ The subject of recommended mods is entirely subjective but we have a good select
 * [NgGH's Magic Concepts](https://github.com/NgGH707/NgGH-Magic-Origins-Mod/)
 * [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 * [Camps and Artifacts Reworked](https://www.nexusmods.com/battlebrothers/mods/678)
+* [PoV](https://discord.gg/NspEagKfe6) - navigate to their discord for info
 
 ## UI and cosmetic
 * [Red Court UI](https://www.nexusmods.com/battlebrothers/mods/489)
