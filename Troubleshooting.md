@@ -9,6 +9,8 @@
 * If you have unzipped mods delete your Battle Brothers installation, verify files and start over.
 * **One Drive** is just terrible for Battle Brothers and will create issues for you even if you run no mods. Battle Brothers requires you to have access to your savegame and logfile locations on your local system, while Microsoft's service sends them into the cloud where the game doesn't have easy access to them.
 * [Instructions on how to disable it](https://answers.microsoft.com/en-us/windows/forum/all/documents-folder-stuck-in-onedrive-and-duplicate/286f11c1-f74e-4808-b306-fd1f25abbe85)
+* [Instructions if your documents folder gets stuck on one drive after disabling it](https://learn.microsoft.com/en-us/answers/questions/3724906/documents-folder-stuck-in-onedrive-and-duplicate-p?forum=windows-all&referrer=answers) - Specifically Craigmore's reply on Jan 1st 2023
+
 * Make sure the game is whitelisted in your antivirus as suggested by Overhype.
 * Remove Steam Save Autocloud as shown below:
 
