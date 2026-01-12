@@ -19,6 +19,7 @@
 * Ensure the main Battle Brothers folder looks like below. Do **not** use it as a folder to place your unneeded mods. Mods placed here may still load with your regular mod list. This is how it's supposed to look like:
 
 ![image](https://github.com/user-attachments/assets/59ba1d7d-eded-44d2-80c0-2c30dbb91ea4)
+> note that in the screenshot there's the backer dlcs but as noted they are not required.
 * Do not use Vortex. Vortex is simply not a good tool to manage your Battle Brothers mods and can create issues down the line.
 * Never unzip your mods. No mods for Battle Brothers are supposed to be unzipped.
 * Place the required mods in your `Battle Brothers/data` folder as shown in the screenshot below:
