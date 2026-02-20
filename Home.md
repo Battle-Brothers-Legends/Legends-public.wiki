@@ -80,14 +80,16 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 - *Emo Used HM01* - programming, art
 - *Koltira* - programming
 - *Breaky* - programming, support
-- *Chopeks* - programming, support
+- *chopeks* - programming, support
 - *Son of Satan* - programming
 - *Olve* - art
 - *Shiro* - art
 - *Evie Nekomancer* ꜀(^. .^꜀ )꜆੭ - art
+- *Ivan* - art
+- *Hanter* - programming
+- *Narkh* - art
 
 #### Previous Contributors
-- *Hanter* - programming
 - *James Luong* - programming
 - *Vazl* - vala, backgrounds, rune system, events
 - *Karl* - Character art, enemies, armor, weapons, items
