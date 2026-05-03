@@ -9,7 +9,7 @@ The subject of recommended mods is entirely subjective but we have a good select
 
 ## Content Mods
 * [RotU](https://discord.gg/uVaDEys6rh) - navigate to their discord for info
-* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new mod based on the original Sellswords on nexus, but now has no other dependencies
+* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new mod based on the original Sellswords on nexus, but now has no other dependencies - **CURRENTLY INCOMPATIBLE WITH 19.3.+**
 * [NgGH's Magic Concepts](https://github.com/NgGH707/NgGH-Magic-Origins-Mod/) - currently outdated
 * [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 * [PoV](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_PoV) - navigate to their discord for info
