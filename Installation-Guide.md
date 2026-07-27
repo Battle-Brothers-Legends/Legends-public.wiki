@@ -5,8 +5,8 @@
 * You will need all the regular Battle Brothers DLCs to run Legends. Backer DLCs **are not required** 
 * [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases) - you need both files to run the mod - `mod_legends-19.3.xx.zip` and `mod_legends-assets-19.3.xx.zip`
 > Asset files are usually a few versions behind because we don't add new art often, but the link for it will always be in the release
-* [MSU](https://www.nexusmods.com/battlebrothers/mods/479)
-* [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
+* [MSU](https://github.com/MSUTeam/MSU/releases)
+* [Modern Hooks](https://github.com/MSUTeam/Modern-Hooks/releases)
 
 * [Mod Hooks](https://www.nexusmods.com/battlebrothers/mods/42) is integrated into Legends and you don't need it (**[Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)** is still required).
 
