@@ -4,11 +4,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_06.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_06.png" align="center" />
 		<b>Adventurous Noble</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -46,11 +46,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_70.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_70.png" align="center" />
 		<b>Anatomist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>12</b>
 	  </th>
 	</tr>
@@ -88,11 +88,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_40.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_40.png" align="center" />
 		<b>Apprentice</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -130,11 +130,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_53.png" align="center" />
 		<b>Assassin</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -172,11 +172,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_53.png" align="center" />
 		<b>Southern Assassin</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -214,11 +214,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_58.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_58.png" align="center" />
 		<b>Barbarian</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>30</b>
 	  </th>
 	</tr>
@@ -256,11 +256,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_37.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_37.png" align="center" />
 		<b>Bastard</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>21</b>
 	  </th>
 	</tr>
@@ -298,11 +298,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_57.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_57.png" align="center" />
 		<b>Beast Slayer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>15</b>
 	  </th>
 	</tr>
@@ -340,11 +340,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_18.png" align="center" />
 		<b>Beggar</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>3</b>
 	  </th>
 	</tr>
@@ -382,11 +382,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_64.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_64.png" align="center" />
 		<b>Belly Dancer Event</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -424,11 +424,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_29.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_29.png" align="center" />
 		<b>Bowyer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -466,11 +466,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_27.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_27.png" align="center" />
 		<b>Brawler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>13</b>
 	  </th>
 	</tr>
@@ -508,11 +508,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_43.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_43.png" align="center" />
 		<b>Butcher</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>9</b>
 	  </th>
 	</tr>
@@ -550,11 +550,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_12.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_12.png" align="center" />
 		<b>Caravan Hand</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -592,11 +592,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_companion.png" align="center" />
 		<b>Companion</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -634,11 +634,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_companion.png" align="center" />
 		<b>Companion Twohanded</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>12</b>
 	  </th>
 	</tr>
@@ -676,11 +676,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_companion.png" align="center" />
 		<b>Companion Ranged</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>11</b>
 	  </th>
 	</tr>
@@ -718,11 +718,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_34.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_34.png" align="center" />
 		<b>Converted Cultist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>4</b>
 	  </th>
 	</tr>
@@ -760,11 +760,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_51.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_51.png" align="center" />
 		<b>Cripple</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>2</b>
 	  </th>
 	</tr>
@@ -802,11 +802,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_65.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_65.png" align="center" />
 		<b>Crucified</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>30</b>
 	  </th>
 	</tr>
@@ -844,11 +844,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_54.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_54.png" align="center" />
 		<b>Crusader</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>23</b>
 	  </th>
 	</tr>
@@ -886,11 +886,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_34.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_34.png" align="center" />
 		<b>Cultist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>7</b>
 	  </th>
 	</tr>
@@ -928,11 +928,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_36.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_36.png" align="center" />
 		<b>Daytaler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -970,11 +970,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_07.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_07.png" align="center" />
 		<b>Deserter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>11</b>
 	  </th>
 	</tr>
@@ -1012,11 +1012,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_08.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_08.png" align="center" />
 		<b>Disowned Noble</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>17</b>
 	  </th>
 	</tr>
@@ -1054,11 +1054,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_52.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_52.png" align="center" />
 		<b>Eunuch</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -1096,11 +1096,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_72.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_72.png" align="center" />
 		<b>Executioner</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>12</b>
 	  </th>
 	</tr>
@@ -1138,11 +1138,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_09.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_09.png" align="center" />
 		<b>Farmhand</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -1180,11 +1180,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_15.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_15.png" align="center" />
 		<b>Fisherman</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>9</b>
 	  </th>
 	</tr>
@@ -1222,11 +1222,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_26.png" align="center" />
 		<b>Flagellant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -1264,11 +1264,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_20.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_20.png" align="center" />
 		<b>Gambler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -1306,11 +1306,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_61.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_61.png" align="center" />
 		<b>Gladiator</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>38</b>
 	  </th>
 	</tr>
@@ -1348,11 +1348,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_28.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_28.png" align="center" />
 		<b>Gravedigger</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -1390,11 +1390,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_25.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_25.png" align="center" />
 		<b>Graverobber</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -1432,11 +1432,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_33.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_33.png" align="center" />
 		<b>Hedge Knight</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>50</b>
 	  </th>
 	</tr>
@@ -1474,11 +1474,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_47.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_47.png" align="center" />
 		<b>Historian</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>7</b>
 	  </th>
 	</tr>
@@ -1516,11 +1516,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_50.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_50.png" align="center" />
 		<b>Houndmaster</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>11</b>
 	  </th>
 	</tr>
@@ -1558,11 +1558,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_22.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_22.png" align="center" />
 		<b>Hunter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -1600,11 +1600,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_14.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_14.png" align="center" />
 		<b>Juggler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -1642,11 +1642,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_02.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_02.png" align="center" />
 		<b>Killer On The Run</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -1684,11 +1684,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_59.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_59.png" align="center" />
 		<b>King\'s Guard</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>30</b>
 	  </th>
 	</tr>
@@ -1726,11 +1726,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_71.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_71.png" align="center" />
 		<b>Lindwurm Slayer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>31</b>
 	  </th>
 	</tr>
@@ -1768,11 +1768,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_04.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_04.png" align="center" />
 		<b>Lumberjack</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>13</b>
 	  </th>
 	</tr>
@@ -1810,11 +1810,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_62.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_62.png" align="center" />
 		<b>Manhunter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>18</b>
 	  </th>
 	</tr>
@@ -1852,11 +1852,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_17.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_17.png" align="center" />
 		<b>Mason</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -1894,11 +1894,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_46.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_46.png" align="center" />
 		<b>Messenger</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>9</b>
 	  </th>
 	</tr>
@@ -1936,11 +1936,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_35.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_35.png" align="center" />
 		<b>Militia</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>14</b>
 	  </th>
 	</tr>
@@ -1978,11 +1978,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_05.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_05.png" align="center" />
 		<b>Miller</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>7</b>
 	  </th>
 	</tr>
@@ -2020,11 +2020,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_45.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_45.png" align="center" />
 		<b>Miner</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -2062,11 +2062,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_troubadour.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_troubadour.png" align="center" />
 		<b>Minstrel</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>19</b>
 	  </th>
 	</tr>
@@ -2104,11 +2104,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_13.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_13.png" align="center" />
 		<b>Monk</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -2146,11 +2146,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_26.png" align="center" />
 		<b>Monk Turned Flagellant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -2188,11 +2188,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_63.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_63.png" align="center" />
 		<b>Nomad</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>28</b>
 	  </th>
 	</tr>
@@ -2230,11 +2230,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_63.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_63.png" align="center" />
 		<b>Nomad Ranged</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>28</b>
 	  </th>
 	</tr>
@@ -2272,11 +2272,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_55.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_55.png" align="center" />
 		<b>Orc Slayer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -2314,11 +2314,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_13.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_13.png" align="center" />
 		<b>Pacified Flagellant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -2356,11 +2356,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_69.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_69.png" align="center" />
 		<b>Paladin</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>22</b>
 	  </th>
 	</tr>
@@ -2398,11 +2398,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_69.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_69.png" align="center" />
 		<b>Paladin</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>22</b>
 	  </th>
 	</tr>
@@ -2440,11 +2440,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_19.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_19.png" align="center" />
 		<b>Peddler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -2482,11 +2482,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_56.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_56.png" align="center" />
 		<b>Pimp</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -2524,11 +2524,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_21.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_21.png" align="center" />
 		<b>Poacher</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -2566,11 +2566,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_49.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_49.png" align="center" />
 		<b>Raider</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>28</b>
 	  </th>
 	</tr>
@@ -2608,11 +2608,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_41.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_41.png" align="center" />
 		<b>Ratcatcher</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>4</b>
 	  </th>
 	</tr>
@@ -2650,11 +2650,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_38.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_38.png" align="center" />
 		<b>Refugee</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>4</b>
 	  </th>
 	</tr>
@@ -2692,11 +2692,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_24.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_24.png" align="center" />
 		<b>Retired Soldier</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>15</b>
 	  </th>
 	</tr>
@@ -2734,11 +2734,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_10.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_10.png" align="center" />
 		<b>Sellsword</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -2776,11 +2776,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_16.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_16.png" align="center" />
 		<b>Servant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>4</b>
 	  </th>
 	</tr>
@@ -2818,11 +2818,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_44.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_44.png" align="center" />
 		<b>Shepherd</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>8</b>
 	  </th>
 	</tr>
@@ -2860,11 +2860,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_60.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_60.png" align="center" />
 		<b>Slave</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -2902,11 +2902,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_03.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_03.png" align="center" />
 		<b>Squire</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>26</b>
 	  </th>
 	</tr>
@@ -2944,11 +2944,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_30.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_30.png" align="center" />
 		<b>Swordmaster</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -2986,11 +2986,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_48.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_48.png" align="center" />
 		<b>Tailor</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -3028,11 +3028,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_11.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_11.png" align="center" />
 		<b>Thief</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -3070,11 +3070,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_32.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_32.png" align="center" />
 		<b>Vagabond</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>9</b>
 	  </th>
 	</tr>
@@ -3112,11 +3112,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_31.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_31.png" align="center" />
 		<b>Wildman</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>18</b>
 	  </th>
 	</tr>
@@ -3154,11 +3154,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_23.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_23.png" align="center" />
 		<b>Witchhunter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>21</b>
 	  </th>
 	</tr>
@@ -3196,11 +3196,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_06.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_06.png" align="center" />
 		<b>Adventurous Noble Ranged</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -3238,11 +3238,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_alchemist.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_alchemist.png" align="center" />
 		<b>Alchemist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -3280,11 +3280,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_nobleranged.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_nobleranged.png" align="center" />
 		<b>Arbalester</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -3322,11 +3322,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_26.png" align="center" />
 		<b>Battle Sister</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>18</b>
 	  </th>
 	</tr>
@@ -3364,11 +3364,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_64.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_64.png" align="center" />
 		<b>Belly Dancer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -3406,11 +3406,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_berserker.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_berserker.png" align="center" />
 		<b>Berserker</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -3448,11 +3448,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_blacksmith.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_blacksmith.png" align="center" />
 		<b>Blacksmith</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>23</b>
 	  </th>
 	</tr>
@@ -3490,11 +3490,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_bladedancer.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_bladedancer.png" align="center" />
 		<b>Bladedancer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>45</b>
 	  </th>
 	</tr>
@@ -3532,11 +3532,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_bountyhunter.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_bountyhunter.png" align="center" />
 		<b>Bounty Hunter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>55</b>
 	  </th>
 	</tr>
@@ -3574,11 +3574,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_53.png" align="center" />
 		<b>Assassin Commander</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3616,11 +3616,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_18.png" align="center" />
 		<b>Framed Beggar</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3658,11 +3658,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_18.png" align="center" />
 		<b>Framed Beggar Pending Deletion</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3700,11 +3700,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_berserker.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_berserker.png" align="center" />
 		<b>Berserker Commander</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3742,11 +3742,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/warlock_01.png" height="16" align="center" />
+		<img src="ui/backgrounds/warlock_01.png" align="center" />
 		<b>Master Necromancer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3784,11 +3784,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_noble_usurper.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_noble_usurper.png" align="center" />
 		<b>Noble Usurper</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -3826,11 +3826,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_19.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_19.png" align="center" />
 		<b>Merchant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3868,11 +3868,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_ranger.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_ranger.png" align="center" />
 		<b>Ranger Commander</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3910,11 +3910,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_companion.png" align="center" />
 		<b>Lonewolf Companion</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3952,11 +3952,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_companion.png" align="center" />
 		<b>Lonewolf Companion Ranged</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -3994,11 +3994,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_conscript.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_conscript.png" align="center" />
 		<b>Conscript</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -4036,11 +4036,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_ranged_conscript.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_ranged_conscript.png" align="center" />
 		<b>Conscript Gunner</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -4078,11 +4078,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_54.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_54.png" align="center" />
 		<b>Holy Crusader</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4120,11 +4120,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_dervish.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_dervish.png" align="center" />
 		<b>Dervish</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>14</b>
 	  </th>
 	</tr>
@@ -4162,11 +4162,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_08.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_08.png" align="center" />
 		<b>Adventurous Noble Ranged</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>17</b>
 	  </th>
 	</tr>
@@ -4204,11 +4204,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_donkey.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_donkey.png" align="center" />
 		<b>Donkey</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4246,11 +4246,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/druid_background.png" height="16" align="center" />
+		<img src="ui/backgrounds/druid_background.png" align="center" />
 		<b>Druid</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -4288,11 +4288,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_foot_soldier.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_foot_soldier.png" align="center" />
 		<b>Foot Soldier</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -4330,11 +4330,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_gladiator_prizefighter.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_gladiator_prizefighter.png" align="center" />
 		<b>Gladiator Prizefighter</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>38</b>
 	  </th>
 	</tr>
@@ -4372,11 +4372,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_guildmaster.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_guildmaster.png" align="center" />
 		<b>Guild Master</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>27</b>
 	  </th>
 	</tr>
@@ -4414,11 +4414,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_herbalist.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_herbalist.png" align="center" />
 		<b>Herbalist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>18</b>
 	  </th>
 	</tr>
@@ -4456,11 +4456,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_house_guard.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_house_guard.png" align="center" />
 		<b>House Guard</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -4498,11 +4498,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_husk.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_husk.png" align="center" />
 		<b>Husk</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -4540,11 +4540,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_wizard.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_wizard.png" align="center" />
 		<b>Illusionist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -4582,11 +4582,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_inventor.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_inventor.png" align="center" />
 		<b>Inventor</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>25</b>
 	  </th>
 	</tr>
@@ -4624,11 +4624,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_ironmonger.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_ironmonger.png" align="center" />
 		<b>Ironmonger</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>11</b>
 	  </th>
 	</tr>
@@ -4666,11 +4666,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_leech_peddler.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_leech_peddler.png" align="center" />
 		<b>Leech Peddler</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>6</b>
 	  </th>
 	</tr>
@@ -4708,11 +4708,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_auxiliary.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_auxiliary.png" align="center" />
 		<b>Auxiliary</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4750,11 +4750,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_centurion.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_centurion.png" align="center" />
 		<b>Centurion</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4792,11 +4792,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_gladiator.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_gladiator.png" align="center" />
 		<b>Gladiator Legion</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4834,11 +4834,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_honourguard.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_honourguard.png" align="center" />
 		<b>Honour Guard</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4876,11 +4876,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_legate.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_legate.png" align="center" />
 		<b>Legate</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4918,11 +4918,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_legionaire.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_legionaire.png" align="center" />
 		<b>Legionary</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -4960,11 +4960,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_prefect.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_prefect.png" align="center" />
 		<b>Prefect</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5002,11 +5002,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_legion_slave.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_legion_slave.png" align="center" />
 		<b>Servus</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5044,11 +5044,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_lone_wolf.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_lone_wolf.png" align="center" />
 		<b>Lone Wolf</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5086,11 +5086,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_lurker.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_lurker.png" align="center" />
 		<b>Lurker</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>11</b>
 	  </th>
 	</tr>
@@ -5128,11 +5128,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_magister.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_magister.png" align="center" />
 		<b>Magister</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>27</b>
 	  </th>
 	</tr>
@@ -5170,11 +5170,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_man_at_arms.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_man_at_arms.png" align="center" />
 		<b>Man-At-Arms</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>15</b>
 	  </th>
 	</tr>
@@ -5212,11 +5212,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_master_archer.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_master_archer.png" align="center" />
 		<b>Master Archer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>32</b>
 	  </th>
 	</tr>
@@ -5254,11 +5254,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_muladi.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_muladi.png" align="center" />
 		<b>Muladí</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>16</b>
 	  </th>
 	</tr>
@@ -5296,11 +5296,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_necromancer_4.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_necromancer_4.png" align="center" />
 		<b>Necromancer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -5338,11 +5338,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_vampire.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_vampire.png" align="center" />
 		<b>Necrosavant</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -5380,11 +5380,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/warlock_02.png" height="16" align="center" />
+		<img src="ui/backgrounds/warlock_02.png" align="center" />
 		<b>Necro Warlock</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>50</b>
 	  </th>
 	</tr>
@@ -5422,11 +5422,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_nightwatch.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_nightwatch.png" align="center" />
 		<b>Nightwatch</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -5464,11 +5464,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_pilgrim.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_pilgrim.png" align="center" />
 		<b>Pilgrim</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>5</b>
 	  </th>
 	</tr>
@@ -5506,11 +5506,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_necromancer_2.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_necromancer_2.png" align="center" />
 		<b>Preserver</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5548,11 +5548,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_puppet.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_puppet.png" align="center" />
 		<b>Puppet</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5590,11 +5590,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_necromancer.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_necromancer.png" align="center" />
 		<b>Puppet Master</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5632,11 +5632,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_ranger.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_ranger.png" align="center" />
 		<b>Ranger</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>35</b>
 	  </th>
 	</tr>
@@ -5674,11 +5674,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_seer.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_seer.png" align="center" />
 		<b>Seer</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5716,11 +5716,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/legend_shieldmaiden.png" height="16" align="center" />
+		<img src="ui/backgrounds/legend_shieldmaiden.png" align="center" />
 		<b>Shieldmaiden</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>30</b>
 	  </th>
 	</tr>
@@ -5758,11 +5758,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_surgeon.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_surgeon.png" align="center" />
 		<b>Surgeon</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>45</b>
 	  </th>
 	</tr>
@@ -5800,11 +5800,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_taxidermist.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_taxidermist.png" align="center" />
 		<b>Taxidermist</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
@@ -5842,11 +5842,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_vala.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_vala.png" align="center" />
 		<b>Vala</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>24</b>
 	  </th>
 	</tr>
@@ -5884,11 +5884,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/warlock_02.png" height="16" align="center" />
+		<img src="ui/backgrounds/warlock_02.png" align="center" />
 		<b>Warlock</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>20</b>
 	  </th>
 	</tr>
@@ -5926,11 +5926,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_necromancer_4.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_necromancer_4.png" align="center" />
 		<b>Summoner</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>0</b>
 	  </th>
 	</tr>
@@ -5968,11 +5968,11 @@
   <thead>
 	<tr>
 	  <th colspan="7" align="left">
-		<img src="ui/backgrounds/background_youngblood.png" height="16" align="center" />
+		<img src="ui/backgrounds/background_youngblood.png" align="center" />
 		<b>Youngblood</b>
 	  </th>
 	  <th colspan="2" align="right">
-		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<img src="ui/icons/asset_daily_money.png" align="center" />
 		<b>10</b>
 	  </th>
 	</tr>
