@@ -3,17 +3,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_06.png" alt="" /> 
-			Adventurous Noble
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_06.png" height="16" align="center" />
+		<b>Adventurous Noble</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -49,17 +45,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_70.png" alt="" /> 
-			Anatomist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>12</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_70.png" height="16" align="center" />
+		<b>Anatomist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>12</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -95,17 +87,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_40.png" alt="" /> 
-			Apprentice
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_40.png" height="16" align="center" />
+		<b>Apprentice</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -141,17 +129,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_53.png" alt="" /> 
-			Assassin
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<b>Assassin</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -187,17 +171,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_53.png" alt="" /> 
-			Southern Assassin
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<b>Southern Assassin</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -233,17 +213,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_58.png" alt="" /> 
-			Barbarian
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>30</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_58.png" height="16" align="center" />
+		<b>Barbarian</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>30</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -279,17 +255,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_37.png" alt="" /> 
-			Bastard
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>21</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_37.png" height="16" align="center" />
+		<b>Bastard</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>21</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -325,17 +297,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_57.png" alt="" /> 
-			Beast Slayer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>15</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_57.png" height="16" align="center" />
+		<b>Beast Slayer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>15</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -371,17 +339,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_18.png" alt="" /> 
-			Beggar
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>3</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<b>Beggar</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>3</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -417,17 +381,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_64.png" alt="" /> 
-			Belly Dancer Event
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_64.png" height="16" align="center" />
+		<b>Belly Dancer Event</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -463,17 +423,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_29.png" alt="" /> 
-			Bowyer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_29.png" height="16" align="center" />
+		<b>Bowyer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -509,17 +465,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_27.png" alt="" /> 
-			Brawler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>13</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_27.png" height="16" align="center" />
+		<b>Brawler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>13</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -555,17 +507,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_43.png" alt="" /> 
-			Butcher
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>9</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_43.png" height="16" align="center" />
+		<b>Butcher</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>9</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -601,17 +549,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_12.png" alt="" /> 
-			Caravan Hand
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_12.png" height="16" align="center" />
+		<b>Caravan Hand</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -647,17 +591,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_companion.png" alt="" /> 
-			Companion
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<b>Companion</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -693,17 +633,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_companion.png" alt="" /> 
-			Companion Twohanded
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>12</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<b>Companion Twohanded</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>12</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -739,17 +675,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_companion.png" alt="" /> 
-			Companion Ranged
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>11</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<b>Companion Ranged</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>11</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -785,17 +717,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_34.png" alt="" /> 
-			Converted Cultist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>4</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_34.png" height="16" align="center" />
+		<b>Converted Cultist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>4</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -831,17 +759,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_51.png" alt="" /> 
-			Cripple
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>2</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_51.png" height="16" align="center" />
+		<b>Cripple</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>2</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -877,17 +801,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_65.png" alt="" /> 
-			Crucified
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>30</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_65.png" height="16" align="center" />
+		<b>Crucified</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>30</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -923,17 +843,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_54.png" alt="" /> 
-			Crusader
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>23</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_54.png" height="16" align="center" />
+		<b>Crusader</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>23</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -969,17 +885,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_34.png" alt="" /> 
-			Cultist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>7</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_34.png" height="16" align="center" />
+		<b>Cultist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>7</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1015,17 +927,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_36.png" alt="" /> 
-			Daytaler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_36.png" height="16" align="center" />
+		<b>Daytaler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1061,17 +969,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_07.png" alt="" /> 
-			Deserter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>11</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_07.png" height="16" align="center" />
+		<b>Deserter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>11</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1107,17 +1011,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_08.png" alt="" /> 
-			Disowned Noble
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>17</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_08.png" height="16" align="center" />
+		<b>Disowned Noble</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>17</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1153,17 +1053,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_52.png" alt="" /> 
-			Eunuch
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_52.png" height="16" align="center" />
+		<b>Eunuch</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1199,17 +1095,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_72.png" alt="" /> 
-			Executioner
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>12</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_72.png" height="16" align="center" />
+		<b>Executioner</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>12</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1245,17 +1137,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_09.png" alt="" /> 
-			Farmhand
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_09.png" height="16" align="center" />
+		<b>Farmhand</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1291,17 +1179,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_15.png" alt="" /> 
-			Fisherman
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>9</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_15.png" height="16" align="center" />
+		<b>Fisherman</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>9</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1337,17 +1221,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_26.png" alt="" /> 
-			Flagellant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<b>Flagellant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1383,17 +1263,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_20.png" alt="" /> 
-			Gambler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_20.png" height="16" align="center" />
+		<b>Gambler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1429,17 +1305,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_61.png" alt="" /> 
-			Gladiator
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>38</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_61.png" height="16" align="center" />
+		<b>Gladiator</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>38</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1475,17 +1347,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_28.png" alt="" /> 
-			Gravedigger
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_28.png" height="16" align="center" />
+		<b>Gravedigger</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1521,17 +1389,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_25.png" alt="" /> 
-			Graverobber
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_25.png" height="16" align="center" />
+		<b>Graverobber</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1567,17 +1431,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_33.png" alt="" /> 
-			Hedge Knight
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>50</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_33.png" height="16" align="center" />
+		<b>Hedge Knight</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>50</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1613,17 +1473,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_47.png" alt="" /> 
-			Historian
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>7</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_47.png" height="16" align="center" />
+		<b>Historian</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>7</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1659,17 +1515,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_50.png" alt="" /> 
-			Houndmaster
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>11</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_50.png" height="16" align="center" />
+		<b>Houndmaster</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>11</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1705,17 +1557,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_22.png" alt="" /> 
-			Hunter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_22.png" height="16" align="center" />
+		<b>Hunter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1751,17 +1599,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_14.png" alt="" /> 
-			Juggler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_14.png" height="16" align="center" />
+		<b>Juggler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1797,17 +1641,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_02.png" alt="" /> 
-			Killer On The Run
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_02.png" height="16" align="center" />
+		<b>Killer On The Run</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1843,17 +1683,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_59.png" alt="" /> 
-			King\'s Guard
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>30</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_59.png" height="16" align="center" />
+		<b>King\'s Guard</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>30</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1889,17 +1725,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_71.png" alt="" /> 
-			Lindwurm Slayer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>31</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_71.png" height="16" align="center" />
+		<b>Lindwurm Slayer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>31</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1935,17 +1767,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_04.png" alt="" /> 
-			Lumberjack
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>13</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_04.png" height="16" align="center" />
+		<b>Lumberjack</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>13</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -1981,17 +1809,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_62.png" alt="" /> 
-			Manhunter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>18</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_62.png" height="16" align="center" />
+		<b>Manhunter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>18</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2027,17 +1851,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_17.png" alt="" /> 
-			Mason
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_17.png" height="16" align="center" />
+		<b>Mason</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2073,17 +1893,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_46.png" alt="" /> 
-			Messenger
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>9</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_46.png" height="16" align="center" />
+		<b>Messenger</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>9</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2119,17 +1935,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_35.png" alt="" /> 
-			Militia
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>14</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_35.png" height="16" align="center" />
+		<b>Militia</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>14</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2165,17 +1977,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_05.png" alt="" /> 
-			Miller
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>7</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_05.png" height="16" align="center" />
+		<b>Miller</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>7</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2211,17 +2019,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_45.png" alt="" /> 
-			Miner
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_45.png" height="16" align="center" />
+		<b>Miner</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2257,17 +2061,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_troubadour.png" alt="" /> 
-			Minstrel
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>19</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_troubadour.png" height="16" align="center" />
+		<b>Minstrel</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>19</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2303,17 +2103,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_13.png" alt="" /> 
-			Monk
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_13.png" height="16" align="center" />
+		<b>Monk</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2349,17 +2145,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_26.png" alt="" /> 
-			Monk Turned Flagellant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<b>Monk Turned Flagellant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2395,17 +2187,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_63.png" alt="" /> 
-			Nomad
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>28</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_63.png" height="16" align="center" />
+		<b>Nomad</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>28</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2441,17 +2229,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_63.png" alt="" /> 
-			Nomad Ranged
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>28</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_63.png" height="16" align="center" />
+		<b>Nomad Ranged</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>28</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2487,17 +2271,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_55.png" alt="" /> 
-			Orc Slayer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_55.png" height="16" align="center" />
+		<b>Orc Slayer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2533,17 +2313,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_13.png" alt="" /> 
-			Pacified Flagellant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_13.png" height="16" align="center" />
+		<b>Pacified Flagellant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2579,17 +2355,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_69.png" alt="" /> 
-			Paladin
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>22</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_69.png" height="16" align="center" />
+		<b>Paladin</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>22</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2625,17 +2397,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_69.png" alt="" /> 
-			Paladin
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>22</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_69.png" height="16" align="center" />
+		<b>Paladin</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>22</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2671,17 +2439,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_19.png" alt="" /> 
-			Peddler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_19.png" height="16" align="center" />
+		<b>Peddler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2717,17 +2481,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_56.png" alt="" /> 
-			Pimp
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_56.png" height="16" align="center" />
+		<b>Pimp</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2763,17 +2523,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_21.png" alt="" /> 
-			Poacher
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_21.png" height="16" align="center" />
+		<b>Poacher</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2809,17 +2565,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_49.png" alt="" /> 
-			Raider
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>28</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_49.png" height="16" align="center" />
+		<b>Raider</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>28</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2855,17 +2607,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_41.png" alt="" /> 
-			Ratcatcher
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>4</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_41.png" height="16" align="center" />
+		<b>Ratcatcher</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>4</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2901,17 +2649,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_38.png" alt="" /> 
-			Refugee
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>4</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_38.png" height="16" align="center" />
+		<b>Refugee</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>4</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2947,17 +2691,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_24.png" alt="" /> 
-			Retired Soldier
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>15</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_24.png" height="16" align="center" />
+		<b>Retired Soldier</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>15</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -2993,17 +2733,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_10.png" alt="" /> 
-			Sellsword
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_10.png" height="16" align="center" />
+		<b>Sellsword</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3039,17 +2775,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_16.png" alt="" /> 
-			Servant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>4</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_16.png" height="16" align="center" />
+		<b>Servant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>4</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3085,17 +2817,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_44.png" alt="" /> 
-			Shepherd
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>8</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_44.png" height="16" align="center" />
+		<b>Shepherd</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>8</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3131,17 +2859,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_60.png" alt="" /> 
-			Slave
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_60.png" height="16" align="center" />
+		<b>Slave</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3177,17 +2901,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_03.png" alt="" /> 
-			Squire
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>26</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_03.png" height="16" align="center" />
+		<b>Squire</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>26</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3223,17 +2943,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_30.png" alt="" /> 
-			Swordmaster
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_30.png" height="16" align="center" />
+		<b>Swordmaster</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3269,17 +2985,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_48.png" alt="" /> 
-			Tailor
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_48.png" height="16" align="center" />
+		<b>Tailor</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3315,17 +3027,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_11.png" alt="" /> 
-			Thief
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_11.png" height="16" align="center" />
+		<b>Thief</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3361,17 +3069,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_32.png" alt="" /> 
-			Vagabond
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>9</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_32.png" height="16" align="center" />
+		<b>Vagabond</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>9</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3407,17 +3111,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_31.png" alt="" /> 
-			Wildman
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>18</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_31.png" height="16" align="center" />
+		<b>Wildman</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>18</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3453,17 +3153,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_23.png" alt="" /> 
-			Witchhunter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>21</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_23.png" height="16" align="center" />
+		<b>Witchhunter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>21</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3499,17 +3195,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_06.png" alt="" /> 
-			Adventurous Noble Ranged
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_06.png" height="16" align="center" />
+		<b>Adventurous Noble Ranged</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3545,17 +3237,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_alchemist.png" alt="" /> 
-			Alchemist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_alchemist.png" height="16" align="center" />
+		<b>Alchemist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3591,17 +3279,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_nobleranged.png" alt="" /> 
-			Arbalester
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_nobleranged.png" height="16" align="center" />
+		<b>Arbalester</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3637,17 +3321,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_26.png" alt="" /> 
-			Battle Sister
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>18</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_26.png" height="16" align="center" />
+		<b>Battle Sister</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>18</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3683,17 +3363,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_64.png" alt="" /> 
-			Belly Dancer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_64.png" height="16" align="center" />
+		<b>Belly Dancer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3729,17 +3405,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_berserker.png" alt="" /> 
-			Berserker
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_berserker.png" height="16" align="center" />
+		<b>Berserker</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3775,17 +3447,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_blacksmith.png" alt="" /> 
-			Blacksmith
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>23</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_blacksmith.png" height="16" align="center" />
+		<b>Blacksmith</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>23</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3821,17 +3489,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_bladedancer.png" alt="" /> 
-			Bladedancer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>45</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_bladedancer.png" height="16" align="center" />
+		<b>Bladedancer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>45</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3867,17 +3531,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_bountyhunter.png" alt="" /> 
-			Bounty Hunter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>55</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_bountyhunter.png" height="16" align="center" />
+		<b>Bounty Hunter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>55</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3913,17 +3573,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_53.png" alt="" /> 
-			Assassin Commander
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_53.png" height="16" align="center" />
+		<b>Assassin Commander</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -3959,17 +3615,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_18.png" alt="" /> 
-			Framed Beggar
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<b>Framed Beggar</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4005,17 +3657,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_18.png" alt="" /> 
-			Framed Beggar Pending Deletion
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_18.png" height="16" align="center" />
+		<b>Framed Beggar Pending Deletion</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4051,17 +3699,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_berserker.png" alt="" /> 
-			Berserker Commander
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_berserker.png" height="16" align="center" />
+		<b>Berserker Commander</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4097,17 +3741,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/warlock_01.png" alt="" /> 
-			Master Necromancer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/warlock_01.png" height="16" align="center" />
+		<b>Master Necromancer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4143,17 +3783,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_noble_usurper.png" alt="" /> 
-			Noble Usurper
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_noble_usurper.png" height="16" align="center" />
+		<b>Noble Usurper</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4189,17 +3825,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_19.png" alt="" /> 
-			Merchant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_19.png" height="16" align="center" />
+		<b>Merchant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4235,17 +3867,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_ranger.png" alt="" /> 
-			Ranger Commander
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_ranger.png" height="16" align="center" />
+		<b>Ranger Commander</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4281,17 +3909,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_companion.png" alt="" /> 
-			Lonewolf Companion
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<b>Lonewolf Companion</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4327,17 +3951,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_companion.png" alt="" /> 
-			Lonewolf Companion Ranged
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_companion.png" height="16" align="center" />
+		<b>Lonewolf Companion Ranged</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4373,17 +3993,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_conscript.png" alt="" /> 
-			Conscript
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_conscript.png" height="16" align="center" />
+		<b>Conscript</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4419,17 +4035,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_ranged_conscript.png" alt="" /> 
-			Conscript Gunner
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_ranged_conscript.png" height="16" align="center" />
+		<b>Conscript Gunner</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4465,17 +4077,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_54.png" alt="" /> 
-			Holy Crusader
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_54.png" height="16" align="center" />
+		<b>Holy Crusader</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4511,17 +4119,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_dervish.png" alt="" /> 
-			Dervish
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>14</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_dervish.png" height="16" align="center" />
+		<b>Dervish</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>14</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4557,17 +4161,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_08.png" alt="" /> 
-			Adventurous Noble Ranged
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>17</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_08.png" height="16" align="center" />
+		<b>Adventurous Noble Ranged</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>17</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4603,17 +4203,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_donkey.png" alt="" /> 
-			Donkey
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_donkey.png" height="16" align="center" />
+		<b>Donkey</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4649,17 +4245,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/druid_background.png" alt="" /> 
-			Druid
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/druid_background.png" height="16" align="center" />
+		<b>Druid</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4695,17 +4287,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_foot_soldier.png" alt="" /> 
-			Foot Soldier
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_foot_soldier.png" height="16" align="center" />
+		<b>Foot Soldier</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4741,17 +4329,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_gladiator_prizefighter.png" alt="" /> 
-			Gladiator Prizefighter
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>38</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_gladiator_prizefighter.png" height="16" align="center" />
+		<b>Gladiator Prizefighter</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>38</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4787,17 +4371,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_guildmaster.png" alt="" /> 
-			Guild Master
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>27</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_guildmaster.png" height="16" align="center" />
+		<b>Guild Master</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>27</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4833,17 +4413,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_herbalist.png" alt="" /> 
-			Herbalist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>18</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_herbalist.png" height="16" align="center" />
+		<b>Herbalist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>18</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4879,17 +4455,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_house_guard.png" alt="" /> 
-			House Guard
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_house_guard.png" height="16" align="center" />
+		<b>House Guard</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4925,17 +4497,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_husk.png" alt="" /> 
-			Husk
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_husk.png" height="16" align="center" />
+		<b>Husk</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -4971,17 +4539,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_wizard.png" alt="" /> 
-			Illusionist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_wizard.png" height="16" align="center" />
+		<b>Illusionist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5017,17 +4581,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_inventor.png" alt="" /> 
-			Inventor
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>25</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_inventor.png" height="16" align="center" />
+		<b>Inventor</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>25</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5063,17 +4623,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_ironmonger.png" alt="" /> 
-			Ironmonger
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>11</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_ironmonger.png" height="16" align="center" />
+		<b>Ironmonger</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>11</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5109,17 +4665,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_leech_peddler.png" alt="" /> 
-			Leech Peddler
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>6</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_leech_peddler.png" height="16" align="center" />
+		<b>Leech Peddler</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>6</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5155,17 +4707,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_auxiliary.png" alt="" /> 
-			Auxiliary
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_auxiliary.png" height="16" align="center" />
+		<b>Auxiliary</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5201,17 +4749,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_centurion.png" alt="" /> 
-			Centurion
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_centurion.png" height="16" align="center" />
+		<b>Centurion</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5247,17 +4791,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_gladiator.png" alt="" /> 
-			Gladiator Legion
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_gladiator.png" height="16" align="center" />
+		<b>Gladiator Legion</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5293,17 +4833,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_honourguard.png" alt="" /> 
-			Honour Guard
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_honourguard.png" height="16" align="center" />
+		<b>Honour Guard</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5339,17 +4875,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_legate.png" alt="" /> 
-			Legate
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_legate.png" height="16" align="center" />
+		<b>Legate</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5385,17 +4917,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_legionaire.png" alt="" /> 
-			Legionary
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_legionaire.png" height="16" align="center" />
+		<b>Legionary</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5431,17 +4959,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_prefect.png" alt="" /> 
-			Prefect
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_prefect.png" height="16" align="center" />
+		<b>Prefect</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5477,17 +5001,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_legion_slave.png" alt="" /> 
-			Servus
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_legion_slave.png" height="16" align="center" />
+		<b>Servus</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5523,17 +5043,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_lone_wolf.png" alt="" /> 
-			Lone Wolf
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_lone_wolf.png" height="16" align="center" />
+		<b>Lone Wolf</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5569,17 +5085,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_lurker.png" alt="" /> 
-			Lurker
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>11</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_lurker.png" height="16" align="center" />
+		<b>Lurker</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>11</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5615,17 +5127,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_magister.png" alt="" /> 
-			Magister
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>27</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_magister.png" height="16" align="center" />
+		<b>Magister</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>27</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5661,17 +5169,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_man_at_arms.png" alt="" /> 
-			Man-At-Arms
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>15</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_man_at_arms.png" height="16" align="center" />
+		<b>Man-At-Arms</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>15</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5707,17 +5211,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_master_archer.png" alt="" /> 
-			Master Archer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>32</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_master_archer.png" height="16" align="center" />
+		<b>Master Archer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>32</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5753,17 +5253,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_muladi.png" alt="" /> 
-			Muladí
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>16</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_muladi.png" height="16" align="center" />
+		<b>Muladí</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>16</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5799,17 +5295,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_necromancer_4.png" alt="" /> 
-			Necromancer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_necromancer_4.png" height="16" align="center" />
+		<b>Necromancer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5845,17 +5337,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_vampire.png" alt="" /> 
-			Necrosavant
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_vampire.png" height="16" align="center" />
+		<b>Necrosavant</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5891,17 +5379,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/warlock_02.png" alt="" /> 
-			Necro Warlock
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>50</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/warlock_02.png" height="16" align="center" />
+		<b>Necro Warlock</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>50</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5937,17 +5421,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_nightwatch.png" alt="" /> 
-			Nightwatch
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_nightwatch.png" height="16" align="center" />
+		<b>Nightwatch</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -5983,17 +5463,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_pilgrim.png" alt="" /> 
-			Pilgrim
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>5</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_pilgrim.png" height="16" align="center" />
+		<b>Pilgrim</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>5</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6029,17 +5505,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_necromancer_2.png" alt="" /> 
-			Preserver
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_necromancer_2.png" height="16" align="center" />
+		<b>Preserver</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6075,17 +5547,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_puppet.png" alt="" /> 
-			Puppet
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_puppet.png" height="16" align="center" />
+		<b>Puppet</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6121,17 +5589,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_necromancer.png" alt="" /> 
-			Puppet Master
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_necromancer.png" height="16" align="center" />
+		<b>Puppet Master</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6167,17 +5631,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_ranger.png" alt="" /> 
-			Ranger
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>35</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_ranger.png" height="16" align="center" />
+		<b>Ranger</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>35</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6213,17 +5673,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_seer.png" alt="" /> 
-			Seer
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_seer.png" height="16" align="center" />
+		<b>Seer</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6259,17 +5715,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/legend_shieldmaiden.png" alt="" /> 
-			Shieldmaiden
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>30</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/legend_shieldmaiden.png" height="16" align="center" />
+		<b>Shieldmaiden</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>30</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6305,17 +5757,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_surgeon.png" alt="" /> 
-			Surgeon
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>45</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_surgeon.png" height="16" align="center" />
+		<b>Surgeon</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>45</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6351,17 +5799,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_taxidermist.png" alt="" /> 
-			Taxidermist
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_taxidermist.png" height="16" align="center" />
+		<b>Taxidermist</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6397,17 +5841,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_vala.png" alt="" /> 
-			Vala
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>24</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_vala.png" height="16" align="center" />
+		<b>Vala</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>24</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6443,17 +5883,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/warlock_02.png" alt="" /> 
-			Warlock
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>20</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/warlock_02.png" height="16" align="center" />
+		<b>Warlock</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>20</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6489,17 +5925,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_necromancer_4.png" alt="" /> 
-			Summoner
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>0</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_necromancer_4.png" height="16" align="center" />
+		<b>Summoner</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>0</b>
 	  </th>
 	</tr>
     <tr align="center">
@@ -6535,17 +5967,13 @@
 <table>
   <thead>
 	<tr>
-	  <th colspan="9" style="padding: 4px;">
-		<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-		  <span style="font-size: 1.2em; font-weight: bold; display: flex; align-items: center; gap: 5px;">
-			<img src="ui/backgrounds/background_youngblood.png" alt="" /> 
-			Youngblood
-		  </span>
-		  <span style="display: flex; align-items: center; gap: 3px;">
-			<img src="ui/icons/asset_daily_money.png" alt="" />
-			<b>10</b>
-		  </span>
-		</div>
+	  <th colspan="7" align="left">
+		<img src="ui/backgrounds/background_youngblood.png" height="16" align="center" />
+		<b>Youngblood</b>
+	  </th>
+	  <th colspan="2" align="right">
+		<img src="ui/icons/asset_daily_money.png" height="16" align="center" />
+		<b>10</b>
 	  </th>
 	</tr>
     <tr align="center">
