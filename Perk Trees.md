@@ -1,7 +1,7 @@
 ## Perk trees
 ### Aggressive
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_27.png"/><b>Aggressive</b></td>
 </tr>
@@ -25,7 +25,7 @@
 
 ### Agile
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_23.png"/><b>Agile</b></td>
 </tr>
@@ -53,7 +53,7 @@
 
 ### Apothecary
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/MaxMedsT2.png"/><b>Apothecary</b></td>
 </tr>
@@ -73,7 +73,7 @@
 
 ### ArcherCommand
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/coordinated_volleys_circle.png"/><b>ArcherCommand</b></td>
 </tr>
@@ -101,7 +101,7 @@
 
 ### Assassin
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/assassinate_circle.png"/><b>Assassin</b></td>
 </tr>
@@ -133,7 +133,7 @@
 
 ### Axe
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_44.png"/><b>Axe</b></td>
 </tr>
@@ -165,7 +165,7 @@
 
 ### Bard
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_music_mastery.png"/><b>Bard</b></td>
 </tr>
@@ -209,7 +209,7 @@
 
 ### Barter
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/BarterT1.png"/><b>Barter</b></td>
 </tr>
@@ -245,7 +245,7 @@
 
 ### Berserker
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_35.png"/><b>Berserker</b></td>
 </tr>
@@ -289,7 +289,7 @@
 
 ### Blacksmith
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_smith.png"/><b>Blacksmith</b></td>
 </tr>
@@ -309,7 +309,7 @@
 
 ### Bow
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_49.png"/><b>Bow</b></td>
 </tr>
@@ -341,7 +341,7 @@
 
 ### Browbeater
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_mace.png"/><b>Browbeater</b></td>
 </tr>
@@ -357,7 +357,7 @@
 
 ### Butcher
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_butcher.png"/><b>Butcher</b></td>
 </tr>
@@ -373,7 +373,7 @@
 
 ### Calm
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/clarity_circle.png"/><b>Calm</b></td>
 </tr>
@@ -401,7 +401,7 @@
 
 ### Caravaneering
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/wheel_maintenance.png"/><b>Caravaneering</b></td>
 </tr>
@@ -429,7 +429,7 @@
 
 ### Cat O' Nine Tails
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_cultist.png"/><b>Cat O' Nine Tails</b></td>
 </tr>
@@ -453,7 +453,7 @@
 
 ### Chef
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/meal_prep_circle.png"/><b>Chef</b></td>
 </tr>
@@ -485,7 +485,7 @@
 
 ### Cleaver
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_52.png"/><b>Cleaver</b></td>
 </tr>
@@ -517,7 +517,7 @@
 
 ### Cloth Armor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/himshaw.png"/><b>Cloth Armor</b></td>
 </tr>
@@ -545,7 +545,7 @@
 
 ### Con Artist
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/sleight_of_hand.png"/><b>Con Artist</b></td>
 </tr>
@@ -561,7 +561,7 @@
 
 ### Conjuration
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/cat_circle.png"/><b>Conjuration</b></td>
 </tr>
@@ -593,7 +593,7 @@
 
 ### Crossbow
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_48.png"/><b>Crossbow</b></td>
 </tr>
@@ -621,7 +621,7 @@
 
 ### Cutthroat
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_04.png"/><b>Cutthroat</b></td>
 </tr>
@@ -665,7 +665,7 @@
 
 ### Dagger
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_51.png"/><b>Dagger</b></td>
 </tr>
@@ -689,7 +689,7 @@
 
 ### Deadeye
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/triplestrike56.png"/><b>Deadeye</b></td>
 </tr>
@@ -725,7 +725,7 @@
 
 ### Devious
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_59.png"/><b>Devious</b></td>
 </tr>
@@ -753,7 +753,7 @@
 
 ### Divination
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scry_perk.png"/><b>Divination</b></td>
 </tr>
@@ -793,7 +793,7 @@
 
 ### Dog Breeder
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_dogs.png"/><b>Dog Breeder</b></td>
 </tr>
@@ -813,7 +813,7 @@
 
 ### Druidic Arts
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/roots_circle.png"/><b>Druidic Arts</b></td>
 </tr>
@@ -845,7 +845,7 @@
 
 ### Druidic transformation
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/bear2_circle.png"/><b>Druidic transformation</b></td>
 </tr>
@@ -869,7 +869,7 @@
 
 ### Evocation
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/storm_circle.png"/><b>Evocation</b></td>
 </tr>
@@ -901,7 +901,7 @@
 
 ### Faith
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/prayer_purple.png"/><b>Faith</b></td>
 </tr>
@@ -925,7 +925,7 @@
 
 ### Farmer
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_bitchfork.png"/><b>Farmer</b></td>
 </tr>
@@ -941,7 +941,7 @@
 
 ### Fast
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/unarmed_lunge.png"/><b>Fast</b></td>
 </tr>
@@ -965,7 +965,7 @@
 
 ### Fit
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_54.png"/><b>Fit</b></td>
 </tr>
@@ -993,7 +993,7 @@
 
 ### Flail
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_47.png"/><b>Flail</b></td>
 </tr>
@@ -1017,7 +1017,7 @@
 
 ### Forceful
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/fullforce_circle.png"/><b>Forceful</b></td>
 </tr>
@@ -1041,7 +1041,7 @@
 
 ### Giant
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_06.png"/><b>Giant</b></td>
 </tr>
@@ -1069,7 +1069,7 @@
 
 ### Gravedigger
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_shovel.png"/><b>Gravedigger</b></td>
 </tr>
@@ -1085,7 +1085,7 @@
 
 ### Hammer
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_53.png"/><b>Hammer</b></td>
 </tr>
@@ -1109,7 +1109,7 @@
 
 ### Healing
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/bandage_circle.png"/><b>Healing</b></td>
 </tr>
@@ -1129,7 +1129,7 @@
 
 ### Heavy Armor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_03.png"/><b>Heavy Armor</b></td>
 </tr>
@@ -1157,7 +1157,7 @@
 
 ### Herbalism
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/herbs_circle.png"/><b>Herbalism</b></td>
 </tr>
@@ -1181,7 +1181,7 @@
 
 ### Herbalist
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_sickle.png"/><b>Herbalist</b></td>
 </tr>
@@ -1197,7 +1197,7 @@
 
 ### Hound Master
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_hound.png"/><b>Hound Master</b></td>
 </tr>
@@ -1225,7 +1225,7 @@
 
 ### Illusion
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/entice_circle_56.png"/><b>Illusion</b></td>
 </tr>
@@ -1261,7 +1261,7 @@
 
 ### Immortal
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lionheart.png"/><b>Immortal</b></td>
 </tr>
@@ -1281,7 +1281,7 @@
 
 ### Inquisition
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_xbow.png"/><b>Inquisition</b></td>
 </tr>
@@ -1297,7 +1297,7 @@
 
 ### Inspirational
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_42.png"/><b>Inspirational</b></td>
 </tr>
@@ -1325,7 +1325,7 @@
 
 ### Intelligent
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_21.png"/><b>Intelligent</b></td>
 </tr>
@@ -1353,7 +1353,7 @@
 
 ### Inventor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_firearm.png"/><b>Inventor</b></td>
 </tr>
@@ -1369,7 +1369,7 @@
 
 ### Inventor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_inventor_anatomy.png"/><b>Inventor</b></td>
 </tr>
@@ -1385,7 +1385,7 @@
 
 ### Juggler
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/leap_circle.png"/><b>Juggler</b></td>
 </tr>
@@ -1421,7 +1421,7 @@
 
 ### Knives
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_dagger.png"/><b>Knives</b></td>
 </tr>
@@ -1441,7 +1441,7 @@
 
 ### Large
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_06.png"/><b>Large</b></td>
 </tr>
@@ -1473,7 +1473,7 @@
 
 ### Leadership
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_28.png"/><b>Leadership</b></td>
 </tr>
@@ -1509,7 +1509,7 @@
 
 ### Light Armor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_29.png"/><b>Light Armor</b></td>
 </tr>
@@ -1537,7 +1537,7 @@
 
 ### Mace
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_43.png"/><b>Mace</b></td>
 </tr>
@@ -1565,7 +1565,7 @@
 
 ### Martyr
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/vengeance_circle.png"/><b>Martyr</b></td>
 </tr>
@@ -1597,7 +1597,7 @@
 
 ### Master Trainer
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_training_01.png"/><b>Master Trainer</b></td>
 </tr>
@@ -1617,7 +1617,7 @@
 
 ### Medium Armor
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lithe.png"/><b>Medium Armor</b></td>
 </tr>
@@ -1645,7 +1645,7 @@
 
 ### Militia
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_militia.png"/><b>Militia</b></td>
 </tr>
@@ -1661,7 +1661,7 @@
 
 ### Miner
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_pickaxe.png"/><b>Miner</b></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 ### Mining
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/pickaxe_02.png"/><b>Mining</b></td>
 </tr>
@@ -1697,7 +1697,7 @@
 
 ### Necromancy
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/raisedead2_circle.png"/><b>Necromancy</b></td>
 </tr>
@@ -1713,7 +1713,7 @@
 
 ### Nets
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/net_perk.png"/><b>Nets</b></td>
 </tr>
@@ -1741,7 +1741,7 @@
 
 ### Organized
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_20.png"/><b>Organized</b></td>
 </tr>
@@ -1777,7 +1777,7 @@
 
 ### Philosophy
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scholar_circle.png"/><b>Philosophy</b></td>
 </tr>
@@ -1797,7 +1797,7 @@
 
 ### Poison
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/mastery_poison.png"/><b>Poison</b></td>
 </tr>
@@ -1813,7 +1813,7 @@
 
 ### Polearm
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_58.png"/><b>Polearm</b></td>
 </tr>
@@ -1845,7 +1845,7 @@
 
 ### Premonition
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scry_trance_circle.png"/><b>Premonition</b></td>
 </tr>
@@ -1869,7 +1869,7 @@
 
 ### Raider
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_raider.png"/><b>Raider</b></td>
 </tr>
@@ -1885,7 +1885,7 @@
 
 ### Ranger
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lookout_circle.png"/><b>Ranger</b></td>
 </tr>
@@ -1913,7 +1913,7 @@
 
 ### Ranger
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lookout_circle.png"/><b>Ranger</b></td>
 </tr>
@@ -1953,7 +1953,7 @@
 
 ### Repair
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/MaxToolsT1.png"/><b>Repair</b></td>
 </tr>
@@ -1977,7 +1977,7 @@
 
 ### Scythe
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_scythe.png"/><b>Scythe</b></td>
 </tr>
@@ -1993,7 +1993,7 @@
 
 ### Seer
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/levitate.png"/><b>Seer</b></td>
 </tr>
@@ -2037,7 +2037,7 @@
 
 ### Shady
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/feint_circle.png"/><b>Shady</b></td>
 </tr>
@@ -2061,7 +2061,7 @@
 
 ### Sharpshooter
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_longbow.png"/><b>Sharpshooter</b></td>
 </tr>
@@ -2077,7 +2077,7 @@
 
 ### Shield
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_05.png"/><b>Shield</b></td>
 </tr>
@@ -2101,7 +2101,7 @@
 
 ### Shortbow
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_shortbow.png"/><b>Shortbow</b></td>
 </tr>
@@ -2117,7 +2117,7 @@
 
 ### Skeleton
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/rebuild_skeleton_circle.png"/><b>Skeleton</b></td>
 </tr>
@@ -2153,7 +2153,7 @@
 
 ### Sling
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_sling.png"/><b>Sling</b></td>
 </tr>
@@ -2169,7 +2169,7 @@
 
 ### Sling
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_sling_mastery.png"/><b>Sling</b></td>
 </tr>
@@ -2197,7 +2197,7 @@
 
 ### Sorcery
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/siphon_circle.png"/><b>Sorcery</b></td>
 </tr>
@@ -2229,7 +2229,7 @@
 
 ### Sparring
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/back_to_basics_circle.png"/><b>Sparring</b></td>
 </tr>
@@ -2253,7 +2253,7 @@
 
 ### Spear
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_45.png"/><b>Spear</b></td>
 </tr>
@@ -2281,7 +2281,7 @@
 
 ### Spearfisher
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_javelin.png"/><b>Spearfisher</b></td>
 </tr>
@@ -2297,7 +2297,7 @@
 
 ### Staff Defense
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_staff.png"/><b>Staff Defense</b></td>
 </tr>
@@ -2313,7 +2313,7 @@
 
 ### Staves
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/staffmastery.png"/><b>Staves</b></td>
 </tr>
@@ -2333,7 +2333,7 @@
 
 ### Sturdy
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/steadfast_circle.png"/><b>Sturdy</b></td>
 </tr>
@@ -2357,7 +2357,7 @@
 
 ### Sword
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_46.png"/><b>Sword</b></td>
 </tr>
@@ -2385,7 +2385,7 @@
 
 ### Swordsman
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_2hsword.png"/><b>Swordsman</b></td>
 </tr>
@@ -2401,7 +2401,7 @@
 
 ### Tenacious
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_30.png"/><b>Tenacious</b></td>
 </tr>
@@ -2429,7 +2429,7 @@
 
 ### Therianthropy
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/true_form_circle.png"/><b>Therianthropy</b></td>
 </tr>
@@ -2457,7 +2457,7 @@
 
 ### Throwing
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_50.png"/><b>Throwing</b></td>
 </tr>
@@ -2489,7 +2489,7 @@
 
 ### Trained
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/back_to_basics_circle.png"/><b>Trained</b></td>
 </tr>
@@ -2517,7 +2517,7 @@
 
 ### Transmutation
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/potion_circle.png"/><b>Transmutation</b></td>
 </tr>
@@ -2545,7 +2545,7 @@
 
 ### Trendy
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/fashionable.png"/><b>Trendy</b></td>
 </tr>
@@ -2561,7 +2561,7 @@
 
 ### Unarmed
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/unarmed_mastery_circle.png"/><b>Unarmed</b></td>
 </tr>
@@ -2593,7 +2593,7 @@
 
 ### Vala Chant
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_chanting_mastery.png"/><b>Vala Chant</b></td>
 </tr>
@@ -2629,7 +2629,7 @@
 
 ### Vala Rune
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="None"/><b>Vala Rune</b></td>
 </tr>
@@ -2641,7 +2641,7 @@
 
 ### Vala Spirits
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_spiritual_bond.png"/><b>Vala Spirits</b></td>
 </tr>
@@ -2665,7 +2665,7 @@
 
 ### Vala Trance
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_trance_mastery.png"/><b>Vala Trance</b></td>
 </tr>
@@ -2693,7 +2693,7 @@
 
 ### Vampire
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/darkflight_circle.png"/><b>Vampire</b></td>
 </tr>
@@ -2729,7 +2729,7 @@
 
 ### Vicious
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_57.png"/><b>Vicious</b></td>
 </tr>
@@ -2757,7 +2757,7 @@
 
 ### Woodsman
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_woodsman.png"/><b>Woodsman</b></td>
 </tr>
@@ -2773,7 +2773,7 @@
 
 ### Woodworking
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/woodworking.png"/><b>Woodworking</b></td>
 </tr>
@@ -2789,7 +2789,7 @@
 
 ### Zombie
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/remake_man_circle.png"/><b>Zombie</b></td>
 </tr>

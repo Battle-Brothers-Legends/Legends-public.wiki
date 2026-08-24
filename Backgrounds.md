@@ -1,6 +1,6 @@
 ## Base stats
 ### Default
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -26,7 +26,7 @@
 </tbody></table>
 
 ### Female
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -52,7 +52,7 @@
 </tbody></table>
 
 ### Skeleton
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -78,7 +78,7 @@
 </tbody></table>
 
 ### Zombie
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -105,7 +105,7 @@
 
 ## Backgrounds
 #### Adventurous Noble
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_06.png" align="center" />
@@ -140,7 +140,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -178,7 +178,7 @@
 </tbody></table>
 
 #### Anatomist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_70.png" align="center" />
@@ -213,7 +213,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -251,7 +251,7 @@
 </tbody></table>
 
 #### Apprentice
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_40.png" align="center" />
@@ -286,7 +286,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -324,7 +324,7 @@
 </tbody></table>
 
 #### Assassin
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_53.png" align="center" />
@@ -359,7 +359,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -397,7 +397,7 @@
 </tbody></table>
 
 #### Assassin Southern
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_53.png" align="center" />
@@ -432,7 +432,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -470,7 +470,7 @@
 </tbody></table>
 
 #### Barbarian
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_58.png" align="center" />
@@ -505,7 +505,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -543,7 +543,7 @@
 </tbody></table>
 
 #### Bastard
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_37.png" align="center" />
@@ -578,7 +578,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -616,7 +616,7 @@
 </tbody></table>
 
 #### Beast Slayer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_57.png" align="center" />
@@ -651,7 +651,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -689,7 +689,7 @@
 </tbody></table>
 
 #### Beggar
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_18.png" align="center" />
@@ -724,7 +724,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -762,7 +762,7 @@
 </tbody></table>
 
 #### Belly Dancer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_64.png" align="center" />
@@ -797,7 +797,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -835,7 +835,7 @@
 </tbody></table>
 
 #### Bowyer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_29.png" align="center" />
@@ -870,7 +870,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -908,7 +908,7 @@
 </tbody></table>
 
 #### Brawler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_27.png" align="center" />
@@ -943,7 +943,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -981,7 +981,7 @@
 </tbody></table>
 
 #### Butcher
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_43.png" align="center" />
@@ -1016,7 +1016,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1054,7 +1054,7 @@
 </tbody></table>
 
 #### Caravan Hand
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_12.png" align="center" />
@@ -1089,7 +1089,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1127,7 +1127,7 @@
 </tbody></table>
 
 #### Companion
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_companion.png" align="center" />
@@ -1162,7 +1162,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1200,7 +1200,7 @@
 </tbody></table>
 
 #### Companion2h
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_companion.png" align="center" />
@@ -1235,7 +1235,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1273,7 +1273,7 @@
 </tbody></table>
 
 #### Companion Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_companion.png" align="center" />
@@ -1308,7 +1308,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1346,7 +1346,7 @@
 </tbody></table>
 
 #### Converted Cultist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_34.png" align="center" />
@@ -1381,7 +1381,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1419,7 +1419,7 @@
 </tbody></table>
 
 #### Cripple
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_51.png" align="center" />
@@ -1454,7 +1454,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1492,7 +1492,7 @@
 </tbody></table>
 
 #### Crucified
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_65.png" align="center" />
@@ -1527,7 +1527,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1565,7 +1565,7 @@
 </tbody></table>
 
 #### Crusader
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_54.png" align="center" />
@@ -1600,7 +1600,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1638,7 +1638,7 @@
 </tbody></table>
 
 #### Cultist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_34.png" align="center" />
@@ -1673,7 +1673,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1711,7 +1711,7 @@
 </tbody></table>
 
 #### Daytaler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_36.png" align="center" />
@@ -1746,7 +1746,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1784,7 +1784,7 @@
 </tbody></table>
 
 #### Deserter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_07.png" align="center" />
@@ -1819,7 +1819,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1857,7 +1857,7 @@
 </tbody></table>
 
 #### Disowned Noble
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_08.png" align="center" />
@@ -1892,7 +1892,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -1930,7 +1930,7 @@
 </tbody></table>
 
 #### Eunuch
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_52.png" align="center" />
@@ -1965,7 +1965,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2003,7 +2003,7 @@
 </tbody></table>
 
 #### Executioner
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_72.png" align="center" />
@@ -2038,7 +2038,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2076,7 +2076,7 @@
 </tbody></table>
 
 #### Farmhand
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_09.png" align="center" />
@@ -2111,7 +2111,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2149,7 +2149,7 @@
 </tbody></table>
 
 #### Fisherman
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_15.png" align="center" />
@@ -2184,7 +2184,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2222,7 +2222,7 @@
 </tbody></table>
 
 #### Flagellant
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_26.png" align="center" />
@@ -2257,7 +2257,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2295,7 +2295,7 @@
 </tbody></table>
 
 #### Gambler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_20.png" align="center" />
@@ -2330,7 +2330,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2368,7 +2368,7 @@
 </tbody></table>
 
 #### Gladiator
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_61.png" align="center" />
@@ -2403,7 +2403,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2441,7 +2441,7 @@
 </tbody></table>
 
 #### Gravedigger
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_28.png" align="center" />
@@ -2476,7 +2476,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2514,7 +2514,7 @@
 </tbody></table>
 
 #### Graverobber
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_25.png" align="center" />
@@ -2549,7 +2549,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2587,7 +2587,7 @@
 </tbody></table>
 
 #### Hedge Knight
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_33.png" align="center" />
@@ -2622,7 +2622,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2660,7 +2660,7 @@
 </tbody></table>
 
 #### Historian
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_47.png" align="center" />
@@ -2695,7 +2695,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2733,7 +2733,7 @@
 </tbody></table>
 
 #### Houndmaster
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_50.png" align="center" />
@@ -2768,7 +2768,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2806,7 +2806,7 @@
 </tbody></table>
 
 #### Hunter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_22.png" align="center" />
@@ -2841,7 +2841,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2879,7 +2879,7 @@
 </tbody></table>
 
 #### Juggler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_14.png" align="center" />
@@ -2914,7 +2914,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -2952,7 +2952,7 @@
 </tbody></table>
 
 #### Killer On The Run
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_02.png" align="center" />
@@ -2987,7 +2987,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3025,7 +3025,7 @@
 </tbody></table>
 
 #### Kings Guard
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_59.png" align="center" />
@@ -3060,7 +3060,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3098,7 +3098,7 @@
 </tbody></table>
 
 #### Legend Adventurous Noble Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_06.png" align="center" />
@@ -3133,7 +3133,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3171,7 +3171,7 @@
 </tbody></table>
 
 #### Legend Alchemist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_alchemist.png" align="center" />
@@ -3206,7 +3206,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3244,7 +3244,7 @@
 </tbody></table>
 
 #### Legend Arbalester
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_nobleranged.png" align="center" />
@@ -3279,7 +3279,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3317,7 +3317,7 @@
 </tbody></table>
 
 #### Legend Battle Sister
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_26.png" align="center" />
@@ -3352,7 +3352,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3390,7 +3390,7 @@
 </tbody></table>
 
 #### Legend Belly Dancer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_64.png" align="center" />
@@ -3425,7 +3425,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3463,7 +3463,7 @@
 </tbody></table>
 
 #### Legend Berserker
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_berserker.png" align="center" />
@@ -3498,7 +3498,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3536,7 +3536,7 @@
 </tbody></table>
 
 #### Legend Blacksmith
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_blacksmith.png" align="center" />
@@ -3571,7 +3571,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3609,7 +3609,7 @@
 </tbody></table>
 
 #### Legend Bladedancer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_bladedancer.png" align="center" />
@@ -3644,7 +3644,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3682,7 +3682,7 @@
 </tbody></table>
 
 #### Legend Bounty Hunter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_bountyhunter.png" align="center" />
@@ -3717,7 +3717,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3755,7 +3755,7 @@
 </tbody></table>
 
 #### Legend Commander Assassin
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_53.png" align="center" />
@@ -3790,7 +3790,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3828,7 +3828,7 @@
 </tbody></table>
 
 #### Legend Commander Beggar
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_18.png" align="center" />
@@ -3863,7 +3863,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3901,7 +3901,7 @@
 </tbody></table>
 
 #### Legend Commander Beggar Scaling
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_18.png" align="center" />
@@ -3936,7 +3936,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -3974,7 +3974,7 @@
 </tbody></table>
 
 #### Legend Commander Berserker
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_berserker.png" align="center" />
@@ -4009,7 +4009,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4047,7 +4047,7 @@
 </tbody></table>
 
 #### Legend Commander Necro
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/warlock_01.png" align="center" />
@@ -4082,7 +4082,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4120,7 +4120,7 @@
 </tbody></table>
 
 #### Legend Commander Noble
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_noble_usurper.png" align="center" />
@@ -4155,7 +4155,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4193,7 +4193,7 @@
 </tbody></table>
 
 #### Legend Commander Peddler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_19.png" align="center" />
@@ -4228,7 +4228,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4266,7 +4266,7 @@
 </tbody></table>
 
 #### Legend Commander Ranger
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_ranger.png" align="center" />
@@ -4301,7 +4301,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4339,7 +4339,7 @@
 </tbody></table>
 
 #### Legend Companion Melee
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_companion.png" align="center" />
@@ -4374,7 +4374,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4412,7 +4412,7 @@
 </tbody></table>
 
 #### Legend Companion Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_companion.png" align="center" />
@@ -4447,7 +4447,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4485,7 +4485,7 @@
 </tbody></table>
 
 #### Legend Conscript
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_conscript.png" align="center" />
@@ -4520,7 +4520,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4558,7 +4558,7 @@
 </tbody></table>
 
 #### Legend Conscript Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_ranged_conscript.png" align="center" />
@@ -4593,7 +4593,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4631,7 +4631,7 @@
 </tbody></table>
 
 #### Legend Crusader
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_54.png" align="center" />
@@ -4666,7 +4666,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4704,7 +4704,7 @@
 </tbody></table>
 
 #### Legend Dervish
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_dervish.png" align="center" />
@@ -4739,7 +4739,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4777,7 +4777,7 @@
 </tbody></table>
 
 #### Legend Disowned Noble Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_08.png" align="center" />
@@ -4812,7 +4812,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4850,7 +4850,7 @@
 </tbody></table>
 
 #### Legend Donkey
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_donkey.png" align="center" />
@@ -4885,7 +4885,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4923,7 +4923,7 @@
 </tbody></table>
 
 #### Legend Druid
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/druid_background.png" align="center" />
@@ -4958,7 +4958,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -4996,7 +4996,7 @@
 </tbody></table>
 
 #### Legend Foot Soldier
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_foot_soldier.png" align="center" />
@@ -5031,7 +5031,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5069,7 +5069,7 @@
 </tbody></table>
 
 #### Legend Gladiator Prizefighter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_gladiator_prizefighter.png" align="center" />
@@ -5104,7 +5104,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5142,7 +5142,7 @@
 </tbody></table>
 
 #### Legend Guildmaster
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_guildmaster.png" align="center" />
@@ -5177,7 +5177,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5215,7 +5215,7 @@
 </tbody></table>
 
 #### Legend Herbalist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_herbalist.png" align="center" />
@@ -5250,7 +5250,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5288,7 +5288,7 @@
 </tbody></table>
 
 #### Legend House Guard
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_house_guard.png" align="center" />
@@ -5323,7 +5323,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5361,7 +5361,7 @@
 </tbody></table>
 
 #### Legend Husk
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_husk.png" align="center" />
@@ -5396,7 +5396,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5434,7 +5434,7 @@
 </tbody></table>
 
 #### Legend Illusionist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_wizard.png" align="center" />
@@ -5469,7 +5469,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5507,7 +5507,7 @@
 </tbody></table>
 
 #### Legend Inventor
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_inventor.png" align="center" />
@@ -5542,7 +5542,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5580,7 +5580,7 @@
 </tbody></table>
 
 #### Legend Ironmonger
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_ironmonger.png" align="center" />
@@ -5615,7 +5615,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5653,7 +5653,7 @@
 </tbody></table>
 
 #### Legend Leech Peddler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_leech_peddler.png" align="center" />
@@ -5688,7 +5688,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5726,7 +5726,7 @@
 </tbody></table>
 
 #### Legend Legion Auxiliary
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_auxiliary.png" align="center" />
@@ -5761,7 +5761,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5799,7 +5799,7 @@
 </tbody></table>
 
 #### Legend Legion Centurion
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_centurion.png" align="center" />
@@ -5834,7 +5834,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5872,7 +5872,7 @@
 </tbody></table>
 
 #### Legend Legion Gladiator
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_gladiator.png" align="center" />
@@ -5907,7 +5907,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -5945,7 +5945,7 @@
 </tbody></table>
 
 #### Legend Legion Honour Guard
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_honourguard.png" align="center" />
@@ -5980,7 +5980,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6018,7 +6018,7 @@
 </tbody></table>
 
 #### Legend Legion Legate
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_legate.png" align="center" />
@@ -6053,7 +6053,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6091,7 +6091,7 @@
 </tbody></table>
 
 #### Legend Legion Legionary
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_legionaire.png" align="center" />
@@ -6126,7 +6126,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6164,7 +6164,7 @@
 </tbody></table>
 
 #### Legend Legion Prefect
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_prefect.png" align="center" />
@@ -6199,7 +6199,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6237,7 +6237,7 @@
 </tbody></table>
 
 #### Legend Legion Slave
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_legion_slave.png" align="center" />
@@ -6272,7 +6272,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6310,7 +6310,7 @@
 </tbody></table>
 
 #### Legend Lonewolf
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_lone_wolf.png" align="center" />
@@ -6345,7 +6345,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6383,7 +6383,7 @@
 </tbody></table>
 
 #### Legend Lurker
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_lurker.png" align="center" />
@@ -6418,7 +6418,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6456,7 +6456,7 @@
 </tbody></table>
 
 #### Legend Magister
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_magister.png" align="center" />
@@ -6491,7 +6491,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6529,7 +6529,7 @@
 </tbody></table>
 
 #### Legend Man At Arms
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_man_at_arms.png" align="center" />
@@ -6564,7 +6564,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6602,7 +6602,7 @@
 </tbody></table>
 
 #### Legend Master Archer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_master_archer.png" align="center" />
@@ -6637,7 +6637,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6675,7 +6675,7 @@
 </tbody></table>
 
 #### Legend Muladi
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_muladi.png" align="center" />
@@ -6710,7 +6710,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6748,7 +6748,7 @@
 </tbody></table>
 
 #### Legend Necro
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/warlock_02.png" align="center" />
@@ -6783,7 +6783,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6821,7 +6821,7 @@
 </tbody></table>
 
 #### Legend Necromancer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_necromancer_4.png" align="center" />
@@ -6856,7 +6856,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6894,7 +6894,7 @@
 </tbody></table>
 
 #### Legend Necrosavant
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_vampire.png" align="center" />
@@ -6929,7 +6929,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -6967,7 +6967,7 @@
 </tbody></table>
 
 #### Legend Nightwatch
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_nightwatch.png" align="center" />
@@ -7002,7 +7002,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7040,7 +7040,7 @@
 </tbody></table>
 
 #### Legend Pilgrim
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_pilgrim.png" align="center" />
@@ -7075,7 +7075,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7113,7 +7113,7 @@
 </tbody></table>
 
 #### Legend Preserver
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_necromancer_2.png" align="center" />
@@ -7148,7 +7148,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7186,7 +7186,7 @@
 </tbody></table>
 
 #### Legend Puppet
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_puppet.png" align="center" />
@@ -7221,7 +7221,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7259,7 +7259,7 @@
 </tbody></table>
 
 #### Legend Puppet Master
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_necromancer.png" align="center" />
@@ -7294,7 +7294,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7332,7 +7332,7 @@
 </tbody></table>
 
 #### Legend Ranger
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_ranger.png" align="center" />
@@ -7367,7 +7367,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7405,7 +7405,7 @@
 </tbody></table>
 
 #### Legend Seer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_seer.png" align="center" />
@@ -7440,7 +7440,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7478,7 +7478,7 @@
 </tbody></table>
 
 #### Legend Shieldmaiden
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/legend_shieldmaiden.png" align="center" />
@@ -7513,7 +7513,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7551,7 +7551,7 @@
 </tbody></table>
 
 #### Legend Surgeon
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_surgeon.png" align="center" />
@@ -7586,7 +7586,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7624,7 +7624,7 @@
 </tbody></table>
 
 #### Legend Taxidermist
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_taxidermist.png" align="center" />
@@ -7659,7 +7659,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7697,7 +7697,7 @@
 </tbody></table>
 
 #### Legend Vala
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_vala.png" align="center" />
@@ -7732,7 +7732,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7770,7 +7770,7 @@
 </tbody></table>
 
 #### Legend Warlock
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/warlock_02.png" align="center" />
@@ -7805,7 +7805,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7843,7 +7843,7 @@
 </tbody></table>
 
 #### Legend Warlock Summoner
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_necromancer_4.png" align="center" />
@@ -7878,7 +7878,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7916,7 +7916,7 @@
 </tbody></table>
 
 #### Legend Youngblood
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_youngblood.png" align="center" />
@@ -7951,7 +7951,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -7989,7 +7989,7 @@
 </tbody></table>
 
 #### Lindwurm Slayer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_71.png" align="center" />
@@ -8024,7 +8024,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8062,7 +8062,7 @@
 </tbody></table>
 
 #### Lumberjack
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_04.png" align="center" />
@@ -8097,7 +8097,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8135,7 +8135,7 @@
 </tbody></table>
 
 #### Manhunter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_62.png" align="center" />
@@ -8170,7 +8170,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8208,7 +8208,7 @@
 </tbody></table>
 
 #### Mason
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_17.png" align="center" />
@@ -8243,7 +8243,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8281,7 +8281,7 @@
 </tbody></table>
 
 #### Messenger
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_46.png" align="center" />
@@ -8316,7 +8316,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8354,7 +8354,7 @@
 </tbody></table>
 
 #### Militia
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_35.png" align="center" />
@@ -8389,7 +8389,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8427,7 +8427,7 @@
 </tbody></table>
 
 #### Miller
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_05.png" align="center" />
@@ -8462,7 +8462,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8500,7 +8500,7 @@
 </tbody></table>
 
 #### Miner
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_45.png" align="center" />
@@ -8535,7 +8535,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8573,7 +8573,7 @@
 </tbody></table>
 
 #### Minstrel
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_troubadour.png" align="center" />
@@ -8608,7 +8608,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8646,7 +8646,7 @@
 </tbody></table>
 
 #### Monk
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_13.png" align="center" />
@@ -8681,7 +8681,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8719,7 +8719,7 @@
 </tbody></table>
 
 #### Monk Turned Flagellant
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_26.png" align="center" />
@@ -8754,7 +8754,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8792,7 +8792,7 @@
 </tbody></table>
 
 #### Nomad
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_63.png" align="center" />
@@ -8827,7 +8827,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8865,7 +8865,7 @@
 </tbody></table>
 
 #### Nomad Ranged
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_63.png" align="center" />
@@ -8900,7 +8900,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -8938,7 +8938,7 @@
 </tbody></table>
 
 #### Orc Slayer
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_55.png" align="center" />
@@ -8973,7 +8973,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9011,7 +9011,7 @@
 </tbody></table>
 
 #### Pacified Flagellant
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_13.png" align="center" />
@@ -9046,7 +9046,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9084,7 +9084,7 @@
 </tbody></table>
 
 #### Paladin
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_69.png" align="center" />
@@ -9119,7 +9119,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9157,7 +9157,7 @@
 </tbody></table>
 
 #### Paladin Old
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_69.png" align="center" />
@@ -9192,7 +9192,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9230,7 +9230,7 @@
 </tbody></table>
 
 #### Peddler
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_19.png" align="center" />
@@ -9265,7 +9265,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9303,7 +9303,7 @@
 </tbody></table>
 
 #### Pimp
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_56.png" align="center" />
@@ -9338,7 +9338,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9376,7 +9376,7 @@
 </tbody></table>
 
 #### Poacher
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_21.png" align="center" />
@@ -9411,7 +9411,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9449,7 +9449,7 @@
 </tbody></table>
 
 #### Raider
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_49.png" align="center" />
@@ -9484,7 +9484,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9522,7 +9522,7 @@
 </tbody></table>
 
 #### Ratcatcher
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_41.png" align="center" />
@@ -9557,7 +9557,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9595,7 +9595,7 @@
 </tbody></table>
 
 #### Refugee
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_38.png" align="center" />
@@ -9630,7 +9630,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9668,7 +9668,7 @@
 </tbody></table>
 
 #### Retired Soldier
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_24.png" align="center" />
@@ -9703,7 +9703,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9741,7 +9741,7 @@
 </tbody></table>
 
 #### Sellsword
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_10.png" align="center" />
@@ -9776,7 +9776,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9814,7 +9814,7 @@
 </tbody></table>
 
 #### Servant
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_16.png" align="center" />
@@ -9849,7 +9849,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9887,7 +9887,7 @@
 </tbody></table>
 
 #### Shepherd
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_44.png" align="center" />
@@ -9922,7 +9922,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -9960,7 +9960,7 @@
 </tbody></table>
 
 #### Slave
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_60.png" align="center" />
@@ -9995,7 +9995,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10033,7 +10033,7 @@
 </tbody></table>
 
 #### Squire
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_03.png" align="center" />
@@ -10068,7 +10068,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10106,7 +10106,7 @@
 </tbody></table>
 
 #### Swordmaster
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_30.png" align="center" />
@@ -10141,7 +10141,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10179,7 +10179,7 @@
 </tbody></table>
 
 #### Tailor
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_48.png" align="center" />
@@ -10214,7 +10214,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10252,7 +10252,7 @@
 </tbody></table>
 
 #### Thief
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_11.png" align="center" />
@@ -10287,7 +10287,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10325,7 +10325,7 @@
 </tbody></table>
 
 #### Vagabond
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_32.png" align="center" />
@@ -10360,7 +10360,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10398,7 +10398,7 @@
 </tbody></table>
 
 #### Wildman
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_31.png" align="center" />
@@ -10433,7 +10433,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
@@ -10471,7 +10471,7 @@
 </tbody></table>
 
 #### Witchhunter
-<table><tbody>
+<table width="100%"><tbody>
 <tr>
   <td colspan="7" align="left">
 	<img src="ui/backgrounds/background_23.png" align="center" />
@@ -10506,7 +10506,7 @@
 </tr>
 <tr><td colspan="9"><details><summary>Click to expand for more details</summary>
 
-<table><tbody>
+<table width="100%"><tbody>
 <tr align="center">
   <td></td>
   <td><img src="ui/icons/health.png"/></td>
