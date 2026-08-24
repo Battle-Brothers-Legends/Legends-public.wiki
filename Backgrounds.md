@@ -168,7 +168,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -241,7 +241,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees.md#philosophy">Philosophy Magic Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees#philosophy">Philosophy Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -314,7 +314,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -387,7 +387,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -460,7 +460,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -533,7 +533,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -606,7 +606,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -679,7 +679,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -752,7 +752,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -825,7 +825,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -898,7 +898,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -971,7 +971,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1044,7 +1044,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#chef">Chef Profession Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#chef">Chef Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1117,7 +1117,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#caravaneering">Caravaneer Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#caravaneering">Caravaneer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1190,7 +1190,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1263,7 +1263,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1336,7 +1336,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1409,7 +1409,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1482,7 +1482,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1555,7 +1555,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1628,7 +1628,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1701,7 +1701,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1774,7 +1774,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1847,7 +1847,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1920,7 +1920,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -1993,7 +1993,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2066,7 +2066,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2139,7 +2139,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2212,7 +2212,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2285,7 +2285,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2358,7 +2358,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#con-artist">Con Artist Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#con-artist">Con Artist Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2431,7 +2431,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2504,7 +2504,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2577,7 +2577,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2650,7 +2650,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2723,7 +2723,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#philosophy">Philosophy Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#philosophy">Philosophy Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2796,7 +2796,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#hound-master">Houndmaster Class Tree</a><br><a href="Perk%20Trees.md#dog-breeder">Dog Breeder Profession Tree</a>
+	<a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#hound-master">Houndmaster Class Tree</a><br><a href="Perk%20Trees#dog-breeder">Dog Breeder Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2869,7 +2869,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -2942,7 +2942,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees.md#con-artist">Con Artist Tree</a>
+	<a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees#con-artist">Con Artist Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3015,7 +3015,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3088,7 +3088,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#immortal">Immortal Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#immortal">Immortal Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3161,7 +3161,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3234,7 +3234,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#poison">Poison Class Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#poison">Poison Class Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3307,7 +3307,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3380,7 +3380,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3453,7 +3453,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#bard">Bard Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#bard">Bard Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3526,7 +3526,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a><br><a href="Perk%20Trees.md#berserker">Berserker Magic Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a><br><a href="Perk%20Trees#berserker">Berserker Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3599,7 +3599,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3672,7 +3672,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3745,7 +3745,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -3818,7 +3818,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees.md#poison">Poison Class Tree</a><br><a href="Perk%20Trees.md#assassin">Assassin Magic Tree</a><br><a href="Perk%20Trees.md#cutthroat">Assassin Leftover Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees#poison">Poison Class Tree</a><br><a href="Perk%20Trees#assassin">Assassin Magic Tree</a><br><a href="Perk%20Trees#cutthroat">Assassin Leftover Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4037,7 +4037,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#berserker">Berserker Magic Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#berserker">Berserker Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4183,7 +4183,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a><br><a href="Perk%20Trees.md#leadership">Captain Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a><br><a href="Perk%20Trees#leadership">Captain Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4256,7 +4256,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a><br><a href="Perk%20Trees.md#caravaneering">Caravaneer Profession Tree</a><br><a href="Perk%20Trees.md#philosophy">Philosophy Magic Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a><br><a href="Perk%20Trees#caravaneering">Caravaneer Profession Tree</a><br><a href="Perk%20Trees#philosophy">Philosophy Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4329,7 +4329,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a><br><a href="Perk%20Trees.md#hound-master">Houndmaster Class Tree</a><br><a href="Perk%20Trees.md#ranger">Ranger Hunt Magic Tree</a><br><a href="Perk%20Trees.md#deadeye">Master Archer Tree</a><br><a href="Perk%20Trees.md#archercommand">Archer Command Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a><br><a href="Perk%20Trees#hound-master">Houndmaster Class Tree</a><br><a href="Perk%20Trees#ranger">Ranger Hunt Magic Tree</a><br><a href="Perk%20Trees#deadeye">Master Archer Tree</a><br><a href="Perk%20Trees#archercommand">Archer Command Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4402,7 +4402,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4475,7 +4475,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4548,7 +4548,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4621,7 +4621,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4694,7 +4694,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4767,7 +4767,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4840,7 +4840,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -4986,7 +4986,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees.md#druidic-arts">Druid Magic Tree</a><br><a href="Perk%20Trees.md#staves">Staves Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees#druidic-arts">Druid Magic Tree</a><br><a href="Perk%20Trees#staves">Staves Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5059,7 +5059,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5132,7 +5132,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5205,7 +5205,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5278,7 +5278,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#poison">Poison Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#poison">Poison Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5351,7 +5351,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5424,7 +5424,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5497,7 +5497,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#illusion">Illusionist Magic Tree</a><br><a href="Perk%20Trees.md#premonition">Premonition Magic Tree</a><br><a href="Perk%20Trees.md#staves">Staves Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#illusion">Illusionist Magic Tree</a><br><a href="Perk%20Trees#premonition">Premonition Magic Tree</a><br><a href="Perk%20Trees#staves">Staves Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5570,7 +5570,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a><br><a href="Perk%20Trees.md#caravaneering">Caravaneer Profession Tree</a><br><a href="Perk%20Trees.md#philosophy">Philosophy Magic Tree</a><br><a href="Perk%20Trees.md#inventor">Inventor Magic Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a><br><a href="Perk%20Trees#caravaneering">Caravaneer Profession Tree</a><br><a href="Perk%20Trees#philosophy">Philosophy Magic Tree</a><br><a href="Perk%20Trees#inventor">Inventor Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5643,7 +5643,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5716,7 +5716,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5789,7 +5789,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5862,7 +5862,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -5935,7 +5935,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a><br><a href="Perk%20Trees.md#juggler">Juggler Class Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a><br><a href="Perk%20Trees#juggler">Juggler Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6008,7 +6008,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6081,7 +6081,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6154,7 +6154,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6227,7 +6227,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6300,7 +6300,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6373,7 +6373,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#immortal">Immortal Magic Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#immortal">Immortal Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6446,7 +6446,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6519,7 +6519,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6592,7 +6592,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#master-trainer">Fencing Teacher Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#master-trainer">Fencing Teacher Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6665,7 +6665,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#ranger">Ranger Hunt Magic Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#ranger">Ranger Hunt Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6738,7 +6738,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#hound-master">Houndmaster Class Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#hound-master">Houndmaster Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6884,7 +6884,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#necromancy">Basic Necro Magic Tree</a><br><a href="Perk%20Trees.md#staves">Staves Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#necromancy">Basic Necro Magic Tree</a><br><a href="Perk%20Trees#staves">Staves Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -6957,7 +6957,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#vampire">Vampire Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#vampire">Vampire Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7030,7 +7030,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7103,7 +7103,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7249,7 +7249,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7395,7 +7395,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a><br><a href="Perk%20Trees.md#ranger">Ranger Hunt Magic Tree</a><br><a href="Perk%20Trees.md#deadeye">Master Archer Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a><br><a href="Perk%20Trees#ranger">Ranger Hunt Magic Tree</a><br><a href="Perk%20Trees#deadeye">Master Archer Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7468,7 +7468,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#seer">Seer Magic Tree</a><br><a href="Perk%20Trees.md#illusion">Illusionist Magic Tree</a><br><a href="Perk%20Trees.md#staves">Staves Magic Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#seer">Seer Magic Tree</a><br><a href="Perk%20Trees#illusion">Illusionist Magic Tree</a><br><a href="Perk%20Trees#staves">Staves Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7541,7 +7541,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7614,7 +7614,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7687,7 +7687,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#woodworking">Woodworking Profession Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a><br><a href="Perk%20Trees.md#trendy">Tailor Class Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#woodworking">Woodworking Profession Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a><br><a href="Perk%20Trees#trendy">Tailor Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7760,7 +7760,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#staff-defense">Staff Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees.md#chef">Chef Profession Tree</a><br><a href="Perk%20Trees.md#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees.md#vala-chant">Vala Chant Magic Tree</a><br><a href="Perk%20Trees.md#vala-trance">Vala Trance Magic Tree</a><br><a href="Perk%20Trees.md#vala-spirits">Vala Spirit Magic Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#staff-defense">Staff Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a><br><a href="Perk%20Trees#chef">Chef Profession Tree</a><br><a href="Perk%20Trees#herbalism">Herbalist Profession Tree</a><br><a href="Perk%20Trees#vala-chant">Vala Chant Magic Tree</a><br><a href="Perk%20Trees#vala-trance">Vala Trance Magic Tree</a><br><a href="Perk%20Trees#vala-spirits">Vala Spirit Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7833,7 +7833,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#sorcery">Warlock Magic Tree</a><br><a href="Perk%20Trees.md#staves">Staves Magic Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#sorcery">Warlock Magic Tree</a><br><a href="Perk%20Trees#staves">Staves Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -7979,7 +7979,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#chef">Chef Profession Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#chef">Chef Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8052,7 +8052,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8125,7 +8125,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#woodworking">Woodworking Profession Tree</a>
+	<a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#woodworking">Woodworking Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8198,7 +8198,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8271,7 +8271,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8344,7 +8344,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8417,7 +8417,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8490,7 +8490,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#chef">Chef Profession Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#chef">Chef Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8563,7 +8563,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#mining">Miner Profession Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#mining">Miner Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8636,7 +8636,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees.md#bard">Bard Magic Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#juggler">Juggler Class Tree</a><br><a href="Perk%20Trees#bard">Bard Magic Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8709,7 +8709,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#healing">Healer Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#healing">Healer Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8782,7 +8782,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8855,7 +8855,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -8928,7 +8928,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9001,7 +9001,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9074,7 +9074,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees.md#faith">Faith Class Tree</a><br><a href="Perk%20Trees.md#apothecary">Healer Profession Tree</a>
+	<a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#cat-o'-nine-tails">Ninetails Class Tree</a><br><a href="Perk%20Trees#faith">Faith Class Tree</a><br><a href="Perk%20Trees#apothecary">Healer Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9147,7 +9147,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9220,7 +9220,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a>
+	<a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9293,7 +9293,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9366,7 +9366,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9439,7 +9439,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a>
+	<a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9512,7 +9512,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a>
+	<a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9585,7 +9585,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#nets">Beast Class Tree</a>
+	<a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#nets">Beast Class Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9658,7 +9658,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a>
+	<a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9731,7 +9731,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#master-trainer">Fencing Teacher Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#master-trainer">Fencing Teacher Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9804,7 +9804,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#shield">Shield Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#shield">Shield Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9877,7 +9877,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#barter">Barter Profession Tree</a><br><a href="Perk%20Trees.md#chef">Chef Profession Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#barter">Barter Profession Tree</a><br><a href="Perk%20Trees#chef">Chef Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -9950,7 +9950,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Beast Tree</a>
+	<a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Beast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10023,7 +10023,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#flail">Flail Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#sling">Sling Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a>
+	<a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#flail">Flail Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#sling">Sling Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10096,7 +10096,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#heavy-armor">Heavy Armor Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10169,7 +10169,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#trained">Trained Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#none">Swordmasters Tree</a><br><a href="Perk%20Trees.md#master-trainer">Fencing Teacher Profession Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#trained">Trained Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#none">Swordmasters Tree</a><br><a href="Perk%20Trees#master-trainer">Fencing Teacher Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10242,7 +10242,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#spear">Spear Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#trendy">Tailor Class Tree</a><br><a href="Perk%20Trees.md#repair">Repair Profession Tree</a>
+	<a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#spear">Spear Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#trendy">Tailor Class Tree</a><br><a href="Perk%20Trees#repair">Repair Profession Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10315,7 +10315,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#bow">Bow Tree</a><br><a href="Perk%20Trees.md#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#martyr">Martyr Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#devious">Devious Tree</a><br><a href="Perk%20Trees.md#none">Civilization Tree</a><br><a href="Perk%20Trees.md#none">Outlaw Tree</a><br><a href="Perk%20Trees.md#con-artist">Con Artist Tree</a>
+	<a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#bow">Bow Tree</a><br><a href="Perk%20Trees#cloth-armor">Cloth Armor Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#martyr">Martyr Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#devious">Devious Tree</a><br><a href="Perk%20Trees#none">Civilization Tree</a><br><a href="Perk%20Trees#none">Outlaw Tree</a><br><a href="Perk%20Trees#con-artist">Con Artist Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10388,7 +10388,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#hammer">Hammer Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#polearm">Polearm Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#organized">Organised Tree</a><br><a href="Perk%20Trees.md#fast">Fast Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a>
+	<a href="Perk%20Trees#hammer">Hammer Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#polearm">Polearm Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#medium-armor">Medium Armor Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#organized">Organised Tree</a><br><a href="Perk%20Trees#fast">Fast Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10461,7 +10461,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#mace">Mace Tree</a><br><a href="Perk%20Trees.md#axe">Axe Tree</a><br><a href="Perk%20Trees.md#throwing">Throwing Tree</a><br><a href="Perk%20Trees.md#unarmed">Fists Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees.md#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees.md#large">Large Tree</a><br><a href="Perk%20Trees.md#fit">Fit Tree</a><br><a href="Perk%20Trees.md#none">Greenskin Tree</a>
+	<a href="Perk%20Trees#mace">Mace Tree</a><br><a href="Perk%20Trees#axe">Axe Tree</a><br><a href="Perk%20Trees#throwing">Throwing Tree</a><br><a href="Perk%20Trees#unarmed">Fists Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#sturdy">Sturdy Tree</a><br><a href="Perk%20Trees#tenacious">Indestructible Tree</a><br><a href="Perk%20Trees#large">Large Tree</a><br><a href="Perk%20Trees#fit">Fit Tree</a><br><a href="Perk%20Trees#none">Greenskin Tree</a>
   </td>
 </tr>
 </tbody></table>
@@ -10534,7 +10534,7 @@
 	<b>Guaranteed Perk Trees</b>
   </td>
   <td colspan="8" align="left">
-	<a href="Perk%20Trees.md#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees.md#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees.md#sword">Sword Tree</a><br><a href="Perk%20Trees.md#dagger">Dagger Tree</a><br><a href="Perk%20Trees.md#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees.md#agile">Agile Tree</a><br><a href="Perk%20Trees.md#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees.md#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees.md#calm">Calm Tree</a><br><a href="Perk%20Trees.md#vicious">Vicious Tree</a><br><a href="Perk%20Trees.md#none">Undead Tree</a><br><a href="Perk%20Trees.md#none">Occult Tree</a><br><a href="Perk%20Trees.md#poison">Poison Class Tree</a>
+	<a href="Perk%20Trees#crossbow">Crossbow Tree</a><br><a href="Perk%20Trees#cleaver">Cleaver Tree</a><br><a href="Perk%20Trees#sword">Sword Tree</a><br><a href="Perk%20Trees#dagger">Dagger Tree</a><br><a href="Perk%20Trees#light-armor">Light Armor Tree</a><br><a href="Perk%20Trees#agile">Agile Tree</a><br><a href="Perk%20Trees#inspirational">Inspirational Tree</a><br><a href="Perk%20Trees#intelligent">Intelligent Tree</a><br><a href="Perk%20Trees#calm">Calm Tree</a><br><a href="Perk%20Trees#vicious">Vicious Tree</a><br><a href="Perk%20Trees#none">Undead Tree</a><br><a href="Perk%20Trees#none">Occult Tree</a><br><a href="Perk%20Trees#poison">Poison Class Tree</a>
   </td>
 </tr>
 </tbody></table>
