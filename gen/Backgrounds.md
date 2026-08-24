@@ -3,14 +3,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -29,14 +29,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -55,14 +55,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -81,14 +81,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -108,24 +108,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_06.png" align="center" />
+	<img src="../ui/backgrounds/background_06.png" align="center" />
 	<b>Adventurous Noble</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>35</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -143,14 +143,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -181,24 +181,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_70.png" align="center" />
+	<img src="../ui/backgrounds/background_70.png" align="center" />
 	<b>Anatomist</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>12</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -216,14 +216,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -254,24 +254,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_40.png" align="center" />
+	<img src="../ui/backgrounds/background_40.png" align="center" />
 	<b>Apprentice</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>6</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -289,14 +289,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -327,24 +327,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_53.png" align="center" />
+	<img src="../ui/backgrounds/background_53.png" align="center" />
 	<b>Assassin</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>25</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -362,14 +362,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -400,24 +400,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_53.png" align="center" />
+	<img src="../ui/backgrounds/background_53.png" align="center" />
 	<b>Southern Assassin</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>25</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -435,14 +435,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -473,24 +473,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_58.png" align="center" />
+	<img src="../ui/backgrounds/background_58.png" align="center" />
 	<b>Barbarian</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>30</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -508,14 +508,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -546,24 +546,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_37.png" align="center" />
+	<img src="../ui/backgrounds/background_37.png" align="center" />
 	<b>Bastard</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>21</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -581,14 +581,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -619,24 +619,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_57.png" align="center" />
+	<img src="../ui/backgrounds/background_57.png" align="center" />
 	<b>Beast Slayer</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>15</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -654,14 +654,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -692,24 +692,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_18.png" align="center" />
+	<img src="../ui/backgrounds/background_18.png" align="center" />
 	<b>Beggar</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>3</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -727,14 +727,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -765,24 +765,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_64.png" align="center" />
+	<img src="../ui/backgrounds/background_64.png" align="center" />
 	<b>Belly Dancer Event</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>20</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -800,14 +800,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -838,24 +838,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_29.png" align="center" />
+	<img src="../ui/backgrounds/background_29.png" align="center" />
 	<b>Bowyer</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>8</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -873,14 +873,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -911,24 +911,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_27.png" align="center" />
+	<img src="../ui/backgrounds/background_27.png" align="center" />
 	<b>Brawler</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>13</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -946,14 +946,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -984,24 +984,24 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_43.png" align="center" />
+	<img src="../ui/backgrounds/background_43.png" align="center" />
 	<b>Butcher</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>9</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Attribute Range</b></td>
@@ -1019,14 +1019,14 @@
 <table><tbody>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
-  <td><img src="ui/icons/melee_skill.png"/></td>
-  <td><img src="ui/icons/ranged_skill.png"/></td>
-  <td><img src="ui/icons/melee_defense.png"/></td>
-  <td><img src="ui/icons/ranged_defense.png"/></td>
-  <td><img src="ui/icons/fatigue.png"/></td>
-  <td><img src="ui/icons/bravery.png"/></td>
-  <td><img src="ui/icons/initiative.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/melee_skill.png"/></td>
+  <td><img src="../ui/icons/ranged_skill.png"/></td>
+  <td><img src="../ui/icons/melee_defense.png"/></td>
+  <td><img src="../ui/icons/ranged_defense.png"/></td>
+  <td><img src="../ui/icons/fatigue.png"/></td>
+  <td><img src="../ui/icons/bravery.png"/></td>
+  <td><img src="../ui/icons/initiative.png"/></td>
 </tr>
 <tr>
   <td align="left"><b>Full Attribute Range</b></td>
@@ -1057,17 +1057,17 @@
 <table><tbody>
 <tr>
   <td colspan="7" align="left">
-	<img src="ui/backgrounds/background_12.png" align="center" />
+	<img src="../ui/backgrounds/background_12.png" align="center" />
 	<b>Caravan Hand</b>
   </td>
   <td colspan="2" align="right">
-	<img src="ui/icons/asset_daily_money.png" align="center" />
+	<img src="../ui/icons/asset_daily_money.png" align="center" />
 	<b>8</b>
   </td>
 </tr>
 <tr align="center">
   <td></td>
-  <td><img src="ui/icons/health.png"/></td>
+  <td><img src="../ui/icons/health.png"/></td>
   <td><img src="ui/icons/melee_skill.png"/></td>
   <td><img src="ui/icons/ranged_skill.png"/></td>
   <td><img src="ui/icons/melee_defense.png"/></td>
