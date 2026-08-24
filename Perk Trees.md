@@ -1,13 +1,13 @@
 ## Perk trees
 ### Aggressive
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_27.png"/><b>Aggressive</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>5</td>
@@ -25,13 +25,13 @@
 
 ### Agile
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_23.png"/><b>Agile</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -53,13 +53,13 @@
 
 ### Apothecary
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/MaxMedsT2.png"/><b>Apothecary</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -73,13 +73,13 @@
 
 ### ArcherCommand
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/coordinated_volleys_circle.png"/><b>ArcherCommand</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -101,13 +101,13 @@
 
 ### Assassin
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/assassinate_circle.png"/><b>Assassin</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -133,13 +133,13 @@
 
 ### Axe
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_44.png"/><b>Axe</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -165,13 +165,13 @@
 
 ### Bard
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_music_mastery.png"/><b>Bard</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -209,13 +209,13 @@
 
 ### Barter
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/BarterT1.png"/><b>Barter</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -245,13 +245,13 @@
 
 ### Berserker
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_35.png"/><b>Berserker</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -289,13 +289,13 @@
 
 ### Blacksmith
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_smith.png"/><b>Blacksmith</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -309,13 +309,13 @@
 
 ### Bow
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_49.png"/><b>Bow</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -341,13 +341,13 @@
 
 ### Browbeater
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_mace.png"/><b>Browbeater</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -357,13 +357,13 @@
 
 ### Butcher
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_butcher.png"/><b>Butcher</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -373,13 +373,13 @@
 
 ### Calm
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/clarity_circle.png"/><b>Calm</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -401,13 +401,13 @@
 
 ### Caravaneering
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/wheel_maintenance.png"/><b>Caravaneering</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -429,13 +429,13 @@
 
 ### Cat O' Nine Tails
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_cultist.png"/><b>Cat O' Nine Tails</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -453,13 +453,13 @@
 
 ### Chef
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/meal_prep_circle.png"/><b>Chef</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -485,13 +485,13 @@
 
 ### Cleaver
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_52.png"/><b>Cleaver</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -517,13 +517,13 @@
 
 ### Cloth Armor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/himshaw.png"/><b>Cloth Armor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -545,13 +545,13 @@
 
 ### Con Artist
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/sleight_of_hand.png"/><b>Con Artist</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -561,13 +561,13 @@
 
 ### Conjuration
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/cat_circle.png"/><b>Conjuration</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -593,13 +593,13 @@
 
 ### Crossbow
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_48.png"/><b>Crossbow</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -621,13 +621,13 @@
 
 ### Cutthroat
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_04.png"/><b>Cutthroat</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -665,13 +665,13 @@
 
 ### Dagger
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_51.png"/><b>Dagger</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -689,13 +689,13 @@
 
 ### Deadeye
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/triplestrike56.png"/><b>Deadeye</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -725,13 +725,13 @@
 
 ### Devious
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_59.png"/><b>Devious</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -753,13 +753,13 @@
 
 ### Divination
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scry_perk.png"/><b>Divination</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -793,13 +793,13 @@
 
 ### Dog Breeder
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_dogs.png"/><b>Dog Breeder</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -813,13 +813,13 @@
 
 ### Druidic Arts
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/roots_circle.png"/><b>Druidic Arts</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -845,13 +845,13 @@
 
 ### Druidic transformation
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/bear2_circle.png"/><b>Druidic transformation</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -869,13 +869,13 @@
 
 ### Evocation
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/storm_circle.png"/><b>Evocation</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -901,13 +901,13 @@
 
 ### Faith
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/prayer_purple.png"/><b>Faith</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>4</td>
@@ -925,13 +925,13 @@
 
 ### Farmer
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_bitchfork.png"/><b>Farmer</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -941,13 +941,13 @@
 
 ### Fast
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/unarmed_lunge.png"/><b>Fast</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -965,13 +965,13 @@
 
 ### Fit
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_54.png"/><b>Fit</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -993,13 +993,13 @@
 
 ### Flail
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_47.png"/><b>Flail</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -1017,13 +1017,13 @@
 
 ### Forceful
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/fullforce_circle.png"/><b>Forceful</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>5</td>
@@ -1041,13 +1041,13 @@
 
 ### Giant
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_06.png"/><b>Giant</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1069,13 +1069,13 @@
 
 ### Gravedigger
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_shovel.png"/><b>Gravedigger</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1085,13 +1085,13 @@
 
 ### Hammer
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_53.png"/><b>Hammer</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1109,13 +1109,13 @@
 
 ### Healing
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/bandage_circle.png"/><b>Healing</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -1129,13 +1129,13 @@
 
 ### Heavy Armor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_03.png"/><b>Heavy Armor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1157,13 +1157,13 @@
 
 ### Herbalism
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/herbs_circle.png"/><b>Herbalism</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>4</td>
@@ -1181,13 +1181,13 @@
 
 ### Herbalist
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_sickle.png"/><b>Herbalist</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1197,13 +1197,13 @@
 
 ### Hound Master
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_hound.png"/><b>Hound Master</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1225,13 +1225,13 @@
 
 ### Illusion
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/entice_circle_56.png"/><b>Illusion</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1261,13 +1261,13 @@
 
 ### Immortal
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lionheart.png"/><b>Immortal</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>4</td>
@@ -1281,13 +1281,13 @@
 
 ### Inquisition
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_xbow.png"/><b>Inquisition</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1297,13 +1297,13 @@
 
 ### Inspirational
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_42.png"/><b>Inspirational</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1325,13 +1325,13 @@
 
 ### Intelligent
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_21.png"/><b>Intelligent</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1353,13 +1353,13 @@
 
 ### Inventor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_firearm.png"/><b>Inventor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1369,13 +1369,13 @@
 
 ### Inventor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_inventor_anatomy.png"/><b>Inventor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -1385,13 +1385,13 @@
 
 ### Juggler
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/leap_circle.png"/><b>Juggler</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1421,13 +1421,13 @@
 
 ### Knives
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_dagger.png"/><b>Knives</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1441,13 +1441,13 @@
 
 ### Large
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_06.png"/><b>Large</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1473,13 +1473,13 @@
 
 ### Leadership
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_28.png"/><b>Leadership</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1509,13 +1509,13 @@
 
 ### Light Armor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_29.png"/><b>Light Armor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1537,13 +1537,13 @@
 
 ### Mace
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_43.png"/><b>Mace</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1565,13 +1565,13 @@
 
 ### Martyr
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/vengeance_circle.png"/><b>Martyr</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1597,13 +1597,13 @@
 
 ### Master Trainer
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_training_01.png"/><b>Master Trainer</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -1617,13 +1617,13 @@
 
 ### Medium Armor
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lithe.png"/><b>Medium Armor</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1645,13 +1645,13 @@
 
 ### Militia
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_militia.png"/><b>Militia</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1661,13 +1661,13 @@
 
 ### Miner
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_pickaxe.png"/><b>Miner</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1681,13 +1681,13 @@
 
 ### Mining
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/pickaxe_02.png"/><b>Mining</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1697,13 +1697,13 @@
 
 ### Necromancy
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/raisedead2_circle.png"/><b>Necromancy</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -1713,13 +1713,13 @@
 
 ### Nets
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/net_perk.png"/><b>Nets</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1741,13 +1741,13 @@
 
 ### Organized
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_20.png"/><b>Organized</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1777,13 +1777,13 @@
 
 ### Philosophy
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scholar_circle.png"/><b>Philosophy</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>4</td>
@@ -1797,13 +1797,13 @@
 
 ### Poison
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/mastery_poison.png"/><b>Poison</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -1813,13 +1813,13 @@
 
 ### Polearm
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_58.png"/><b>Polearm</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1845,13 +1845,13 @@
 
 ### Premonition
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/scry_trance_circle.png"/><b>Premonition</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1869,13 +1869,13 @@
 
 ### Raider
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_raider.png"/><b>Raider</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1885,13 +1885,13 @@
 
 ### Ranger
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lookout_circle.png"/><b>Ranger</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1913,13 +1913,13 @@
 
 ### Ranger
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/lookout_circle.png"/><b>Ranger</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1953,13 +1953,13 @@
 
 ### Repair
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/MaxToolsT1.png"/><b>Repair</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -1977,13 +1977,13 @@
 
 ### Scythe
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_scythe.png"/><b>Scythe</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -1993,13 +1993,13 @@
 
 ### Seer
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/levitate.png"/><b>Seer</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2037,13 +2037,13 @@
 
 ### Shady
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/feint_circle.png"/><b>Shady</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2061,13 +2061,13 @@
 
 ### Sharpshooter
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_longbow.png"/><b>Sharpshooter</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2077,13 +2077,13 @@
 
 ### Shield
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_05.png"/><b>Shield</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2101,13 +2101,13 @@
 
 ### Shortbow
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_shortbow.png"/><b>Shortbow</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2117,13 +2117,13 @@
 
 ### Skeleton
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/rebuild_skeleton_circle.png"/><b>Skeleton</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2153,13 +2153,13 @@
 
 ### Sling
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_sling.png"/><b>Sling</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2169,13 +2169,13 @@
 
 ### Sling
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_sling_mastery.png"/><b>Sling</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2197,13 +2197,13 @@
 
 ### Sorcery
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/siphon_circle.png"/><b>Sorcery</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2229,13 +2229,13 @@
 
 ### Sparring
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/back_to_basics_circle.png"/><b>Sparring</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2253,13 +2253,13 @@
 
 ### Spear
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_45.png"/><b>Spear</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2281,13 +2281,13 @@
 
 ### Spearfisher
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_javelin.png"/><b>Spearfisher</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2297,13 +2297,13 @@
 
 ### Staff Defense
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_staff.png"/><b>Staff Defense</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -2313,13 +2313,13 @@
 
 ### Staves
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/staffmastery.png"/><b>Staves</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2333,13 +2333,13 @@
 
 ### Sturdy
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/steadfast_circle.png"/><b>Sturdy</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2357,13 +2357,13 @@
 
 ### Sword
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_46.png"/><b>Sword</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2385,13 +2385,13 @@
 
 ### Swordsman
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_2hsword.png"/><b>Swordsman</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2401,13 +2401,13 @@
 
 ### Tenacious
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_30.png"/><b>Tenacious</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2429,13 +2429,13 @@
 
 ### Therianthropy
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/true_form_circle.png"/><b>Therianthropy</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2457,13 +2457,13 @@
 
 ### Throwing
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_50.png"/><b>Throwing</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2489,13 +2489,13 @@
 
 ### Trained
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/back_to_basics_circle.png"/><b>Trained</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2517,13 +2517,13 @@
 
 ### Transmutation
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/potion_circle.png"/><b>Transmutation</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2545,13 +2545,13 @@
 
 ### Trendy
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/fashionable.png"/><b>Trendy</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>5</td>
@@ -2561,13 +2561,13 @@
 
 ### Unarmed
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/unarmed_mastery_circle.png"/><b>Unarmed</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2593,13 +2593,13 @@
 
 ### Vala Chant
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_chanting_mastery.png"/><b>Vala Chant</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -2629,25 +2629,25 @@
 
 ### Vala Rune
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="None"/><b>Vala Rune</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 </tbody></table>
 
 ### Vala Spirits
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_spiritual_bond.png"/><b>Vala Spirits</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2665,13 +2665,13 @@
 
 ### Vala Trance
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/legend_vala_trance_mastery.png"/><b>Vala Trance</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -2693,13 +2693,13 @@
 
 ### Vampire
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/darkflight_circle.png"/><b>Vampire</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2729,13 +2729,13 @@
 
 ### Vicious
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_57.png"/><b>Vicious</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2757,13 +2757,13 @@
 
 ### Woodsman
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/perk_spec_woodsman.png"/><b>Woodsman</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
@@ -2773,13 +2773,13 @@
 
 ### Woodworking
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/woodworking.png"/><b>Woodworking</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -2789,13 +2789,13 @@
 
 ### Zombie
 
-<table width="100%"><tbody>
+<table><tbody>
 <tr>
   <td colspan="2"><img src="ui/perks/remake_man_circle.png"/><b>Zombie</b></td>
 </tr>
 <tr align="center">
-  <td>Tier</td>
-  <td>Perk</td>
+  <td width="20%">Tier</td>
+  <td width="80%">Perk</td>
 </tr>
 <tr align="center">
   <td>0</td>
