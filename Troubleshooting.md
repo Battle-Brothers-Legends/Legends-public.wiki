@@ -18,19 +18,9 @@
 
 ![image](https://github.com/user-attachments/assets/dc4215da-6727-4bfc-ab6e-f4f62d707d25)
 * Delete any old savegames that you're not currently using. There seems to be an issue with persistence between your Battle Brothers campaigns which leads to a variety of issues. You can also of course move them to a separate folder as backup.
-* Find a memory extender. Battle Brothers is currently limited to use just 2GB of RAM which is barely enough for vanilla, but not enough for large mods like Legends. For GOG you can directly apply [The 4GB Patch](https://discord.gg/a9MmzEDhE8). For both Steam and GOG you can use [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729).
 * If you have a **Radeon Video Card** and use Adrenalin app, make sure to set up your settings like below:
 
 ![image](https://github.com/user-attachments/assets/b14a9732-3dff-4942-8b4b-42d1b8bb57ee)
 
 # Memory Extension
 ## SINCE VERSION 1.5.1.8 THE BASE GAME SUPPORTS MORE THAN 2GB OF RAM AND YOU DON'T NEED ANY MEMORY SOLUTIONS BELOW, OPTIONS BELOW STILL APPLY IF YOU'RE ON AN OLDER VERSION FOR WHATEVER REASON
-
-* Battle Brothers is limited to use just 2GB of ram. This is enough for vanilla, but large mods like Legends with all the additional assets stretch it beyond the limit which causes issues like colourful squares appearing in combat or the world map. **Make sure you never save your game if you see those squares**
-* While previously the only solution was to rebuy the game on GoG and apply the 4GB patcher nowadays we have a few other options to increase the ram usage so you don't experience errors, stuttering or framerate issues.
-* Solution 1: Get and apply [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729), this works for both Steam and GoG.
-* Solution 2: If on Steam, apply [Steamless](https://github.com/atom0s/Steamless/releases/tag/v3.1.0.5) to your Battle Brothers exe and apply the [4GB Patch](https://ntcore.com/4gb-patch/). If on GoG directly apply [4GB Patch](https://ntcore.com/4gb-patch/) as GoG has no DRM.
-
-# Posting a Bug Report
-* Be it on our Discord or here on the Github Repo, when posting a Bug Report make sure you provide your log, located in `C:\Users\YourName\Documents\Battle Brothers\log.html`. This is a bare minimum, we're sadly not mind readers and need this to fix issues.
-* Screenshots and additional context or steps to reproduce is also very important and helpful.
