@@ -13,6 +13,7 @@ The subject of recommended mods is entirely subjective but we have a good select
 * [NgGH's Magic Concepts](https://github.com/NgGH707/NgGH-Magic-Origins-Mod/)
 * [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 * [PoV](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_PoV) - navigate to their discord for info
+* [Fury of the Northmen](https://github.com/SONOS8/Fury-of-the-Northmen---Public-releases)
 
 ## Items
 [Chu-ko-nu](https://www.nexusmods.com/battlebrothers/mods/800)
