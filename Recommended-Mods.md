@@ -9,12 +9,12 @@ The subject of recommended mods is entirely subjective but we have a good select
 
 ## Content Mods
 * [Blazing Deserts+](https://github.com/jcsato/blazing_deserts_plus) - is now fully supported with patches on our side
+* [Fury of the Northmen](https://github.com/SONOS8/Fury-of-the-Northmen---Public-releases) - a true overhaul that uses Legends as a basis, but fundamentally changes base game mechanics in very novel ways
+* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new large content mod based on the original Sellswords on nexus, but now has no other dependencies
 * [RotU](https://discord.gg/uVaDEys6rh) - navigate to their discord for info
-* [Sellswords Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) - a new mod based on the original Sellswords on nexus, but now has no other dependencies
 * [NgGH's Magic Concepts](https://github.com/NgGH707/NgGH-Magic-Origins-Mod/)
 * [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 * [PoV](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_PoV) - navigate to their discord for info 
-* [Fury of the Northmen](https://github.com/SONOS8/Fury-of-the-Northmen---Public-releases)
 
 ## Items
 [Chu-ko-nu](https://www.nexusmods.com/battlebrothers/mods/800)
