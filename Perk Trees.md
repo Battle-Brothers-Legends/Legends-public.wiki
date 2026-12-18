@@ -15,7 +15,7 @@
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#killingfrenzy">KillingFrenzy</a></td>
+  <td><a href="Perks#killing-frenzy">KillingFrenzy</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
@@ -43,11 +43,11 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendtacticalmaneuvers">LegendTacticalManeuvers</a></td>
+  <td><a href="Perks#tactical-maneuvers">LegendTacticalManeuvers</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendinthezone">LegendInTheZone</a></td>
+  <td><a href="Perks#in-the-zone">LegendInTheZone</a></td>
 </tr>
 </tbody></table>
 
@@ -63,11 +63,11 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendincoming">LegendIncoming</a></td>
+  <td><a href="Perks#incoming!">LegendIncoming</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendcoordinatedvolleys">LegendCoordinatedVolleys</a></td>
+  <td><a href="Perks#coordinated-volleys">LegendCoordinatedVolleys</a></td>
 </tr>
 </tbody></table>
 
@@ -83,23 +83,23 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendopportunist">LegendOpportunist</a></td>
+  <td><a href="Perks#opportunist">LegendOpportunist</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendprepared">LegendPrepared</a></td>
+  <td><a href="Perks#prepared">LegendPrepared</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendlurker">LegendLurker</a></td>
+  <td><a href="Perks#lurker">LegendLurker</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendnightraider">LegendNightRaider</a></td>
+  <td><a href="Perks#night-raider">LegendNightRaider</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendassassinate">LegendAssassinate</a></td>
+  <td><a href="Perks#assassinate">LegendAssassinate</a></td>
 </tr>
 </tbody></table>
 
@@ -115,23 +115,23 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendsmashingshields">LegendSmashingShields</a></td>
+  <td><a href="Perks#smashing-shields">LegendSmashingShields</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specaxe">SpecAxe</a></td>
+  <td><a href="Perks#spec-axe">SpecAxe</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendslaughterer">LegendSlaughterer</a></td>
+  <td><a href="Perks#slaughterer">LegendSlaughterer</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbloodyharvest">LegendBloodyHarvest</a></td>
+  <td><a href="Perks#bloody-harvest">LegendBloodyHarvest</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#killingfrenzy">KillingFrenzy</a></td>
+  <td><a href="Perks#killing-frenzy">KillingFrenzy</a></td>
 </tr>
 </tbody></table>
 
@@ -147,31 +147,31 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendcheeron">LegendCheerOn</a></td>
+  <td><a href="Perks#cheer-on">LegendCheerOn</a></td>
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistmusician">LegendSpecialistMusician</a></td>
+  <td><a href="Perks#entrancing-song">LegendSpecialistMusician</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendcacophony">LegendCacophony</a></td>
+  <td><a href="Perks#cacophony">LegendCacophony</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendmanipulative">LegendManipulative</a></td>
+  <td><a href="Perks#manipulative">LegendManipulative</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmasterymusic">LegendMasteryMusic</a></td>
+  <td><a href="Perks#music-mastery">LegendMasteryMusic</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendminnesanger">LegendMinnesanger</a></td>
+  <td><a href="Perks#minnesänger">LegendMinnesanger</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmeistersanger">LegendMeistersanger</a></td>
+  <td><a href="Perks#meistersänger">LegendMeistersanger</a></td>
 </tr>
 </tbody></table>
 
@@ -195,7 +195,7 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#devastatingstrikes">DevastatingStrikes</a></td>
+  <td><a href="Perks#devastating-strikes">DevastatingStrikes</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -203,7 +203,7 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendmuscularity">LegendMuscularity</a></td>
+  <td><a href="Perks#muscularity">LegendMuscularity</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -211,11 +211,11 @@
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendberserkerrage">LegendBerserkerRage</a></td>
+  <td><a href="Perks#berserker-rage">LegendBerserkerRage</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendunburdened">LegendUnburdened</a></td>
+  <td><a href="Perks#unburdened">LegendUnburdened</a></td>
 </tr>
 </tbody></table>
 
@@ -231,11 +231,11 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistblacksmith">LegendSpecialistBlacksmith</a></td>
+  <td><a href="Perks#blacksmiths-technique">LegendSpecialistBlacksmith</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendsmackdown">LegendSmackdown</a></td>
+  <td><a href="Perks#smackdown">LegendSmackdown</a></td>
 </tr>
 </tbody></table>
 
@@ -255,15 +255,15 @@
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specbow">SpecBow</a></td>
+  <td><a href="Perks#spec-bow">SpecBow</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendkeeneyesight">LegendKeenEyesight</a></td>
+  <td><a href="Perks#keen-eyesight">LegendKeenEyesight</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendpatienthunter">LegendPatientHunter</a></td>
+  <td><a href="Perks#patient-hunter">LegendPatientHunter</a></td>
 </tr>
 </tbody></table>
 
@@ -279,7 +279,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistclub">LegendSpecialistClub</a></td>
+  <td><a href="Perks#browbeater\'s-bludgeon">LegendSpecialistClub</a></td>
 </tr>
 </tbody></table>
 
@@ -295,7 +295,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistbutcher">LegendSpecialistButcher</a></td>
+  <td><a href="Perks#butchers-fillet">LegendSpecialistButcher</a></td>
 </tr>
 </tbody></table>
 
@@ -311,19 +311,19 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendalert">LegendAlert</a></td>
+  <td><a href="Perks#alert">LegendAlert</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendpeaceful">LegendPeaceful</a></td>
+  <td><a href="Perks#peaceful">LegendPeaceful</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendclarity">LegendClarity</a></td>
+  <td><a href="Perks#clarity">LegendClarity</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendperfectfocus">LegendPerfectFocus</a></td>
+  <td><a href="Perks#perfect-focus">LegendPerfectFocus</a></td>
 </tr>
 </tbody></table>
 
@@ -339,15 +339,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legenddedication">LegendDedication</a></td>
+  <td><a href="Perks#dedication">LegendDedication</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendpenance">LegendPenance</a></td>
+  <td><a href="Perks#penance">LegendPenance</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendlacerate">LegendLacerate</a></td>
+  <td><a href="Perks#lacerate">LegendLacerate</a></td>
 </tr>
 </tbody></table>
 
@@ -363,15 +363,15 @@
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#speccleaver">SpecCleaver</a></td>
+  <td><a href="Perks#spec-cleaver">SpecCleaver</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendcarnage">LegendCarnage</a></td>
+  <td><a href="Perks#carnage">LegendCarnage</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbloodbath">LegendBloodbath</a></td>
+  <td><a href="Perks#bloodbath">LegendBloodbath</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
@@ -379,7 +379,7 @@
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendlacerate">LegendLacerate</a></td>
+  <td><a href="Perks#lacerate">LegendLacerate</a></td>
 </tr>
 </tbody></table>
 
@@ -395,19 +395,19 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendhimshaw">LegendHimshaw</a></td>
+  <td><a href="Perks#himshaw">LegendHimshaw</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendrecuperation">LegendRecuperation</a></td>
+  <td><a href="Perks#recuperation">LegendRecuperation</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendevasion">LegendEvasion</a></td>
+  <td><a href="Perks#evasion">LegendEvasion</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendfreedomofmovement">LegendFreedomOfMovement</a></td>
+  <td><a href="Perks#freedom-of-movement">LegendFreedomOfMovement</a></td>
 </tr>
 </tbody></table>
 
@@ -423,7 +423,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendsleightofhand">LegendSleightOfHand</a></td>
+  <td><a href="Perks#sleight-of-hand">LegendSleightOfHand</a></td>
 </tr>
 </tbody></table>
 
@@ -439,23 +439,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendsummonfamiliar">LegendSummonFamiliar</a></td>
+  <td><a href="Perks#summon-familiar">LegendSummonFamiliar</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendsummonhound">LegendSummonHound</a></td>
+  <td><a href="Perks#summon-hound">LegendSummonHound</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendsummonfalcon">LegendSummonFalcon</a></td>
+  <td><a href="Perks#summon-falcon">LegendSummonFalcon</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendsummonwolf">LegendSummonWolf</a></td>
+  <td><a href="Perks#summon-wolf">LegendSummonWolf</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendsummonbear">LegendSummonBear</a></td>
+  <td><a href="Perks#summon-bear">LegendSummonBear</a></td>
 </tr>
 </tbody></table>
 
@@ -471,19 +471,19 @@
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#speccrossbow">SpecCrossbow</a></td>
+  <td><a href="Perks#spec-crossbow">SpecCrossbow</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendheightenedreflexes">LegendHeightenedReflexes</a></td>
+  <td><a href="Perks#heightened-reflexes">LegendHeightenedReflexes</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendballistics">LegendBallistics</a></td>
+  <td><a href="Perks#ballistics">LegendBallistics</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendbarrage">LegendBarrage</a></td>
+  <td><a href="Perks#barrage">LegendBarrage</a></td>
 </tr>
 </tbody></table>
 
@@ -503,19 +503,19 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#devastatingstrikes">DevastatingStrikes</a></td>
+  <td><a href="Perks#devastating-strikes">DevastatingStrikes</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#holdout">HoldOut</a></td>
+  <td><a href="Perks#hold-out">HoldOut</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendwindreader">LegendWindReader</a></td>
+  <td><a href="Perks#wind-reader">LegendWindReader</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#killingfrenzy">KillingFrenzy</a></td>
+  <td><a href="Perks#killing-frenzy">KillingFrenzy</a></td>
 </tr>
 </tbody></table>
 
@@ -531,15 +531,15 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendhammerthegap">LegendHammerTheGap</a></td>
+  <td><a href="Perks#hammer-the-gap">LegendHammerTheGap</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specdagger">SpecDagger</a></td>
+  <td><a href="Perks#spec-dagger">SpecDagger</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendflux">LegendFlux</a></td>
+  <td><a href="Perks#flux">LegendFlux</a></td>
 </tr>
 </tbody></table>
 
@@ -555,23 +555,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendblendin">LegendBlendIn</a></td>
+  <td><a href="Perks#blend-in">LegendBlendIn</a></td>
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#coupdegrace">CoupDeGrace</a></td>
+  <td><a href="Perks#coup-de-grace">CoupDeGrace</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendevasion">LegendEvasion</a></td>
+  <td><a href="Perks#evasion">LegendEvasion</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#killingfrenzy">KillingFrenzy</a></td>
+  <td><a href="Perks#killing-frenzy">KillingFrenzy</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendperfectfocus">LegendPerfectFocus</a></td>
+  <td><a href="Perks#perfect-focus">LegendPerfectFocus</a></td>
 </tr>
 </tbody></table>
 
@@ -587,19 +587,19 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendblendin">LegendBlendIn</a></td>
+  <td><a href="Perks#blend-in">LegendBlendIn</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendtruebeliever">LegendTrueBeliever</a></td>
+  <td><a href="Perks#true-believer">LegendTrueBeliever</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendevasion">LegendEvasion</a></td>
+  <td><a href="Perks#evasion">LegendEvasion</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendnightraider">LegendNightRaider</a></td>
+  <td><a href="Perks#night-raider">LegendNightRaider</a></td>
 </tr>
 </tbody></table>
 
@@ -615,23 +615,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendwither">LegendWither</a></td>
+  <td><a href="Perks#wither">LegendWither</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendroots">LegendRoots</a></td>
+  <td><a href="Perks#roots">LegendRoots</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendprayerofhope">LegendPrayerOfHope</a></td>
+  <td><a href="Perks#prayer-of-hope">LegendPrayerOfHope</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendsummonstorm">LegendSummonStorm</a></td>
+  <td><a href="Perks#summon-storm">LegendSummonStorm</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendinsectswarm">LegendInsectSwarm</a></td>
+  <td><a href="Perks#insect-swarm">LegendInsectSwarm</a></td>
 </tr>
 </tbody></table>
 
@@ -647,23 +647,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendmagicmissile">LegendMagicMissile</a></td>
+  <td><a href="Perks#magic-missile">LegendMagicMissile</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendmagicmissilefocus">LegendMagicMissileFocus</a></td>
+  <td><a href="Perks#magic-missile-focus">LegendMagicMissileFocus</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendchainlightning">LegendChainLightning</a></td>
+  <td><a href="Perks#chain-lightning">LegendChainLightning</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendmasterymagicmissile">LegendMasteryMagicMissile</a></td>
+  <td><a href="Perks#magic-missile-mastery">LegendMasteryMagicMissile</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendfirefield">LegendFirefield</a></td>
+  <td><a href="Perks#firefield">LegendFirefield</a></td>
 </tr>
 </tbody></table>
 
@@ -679,15 +679,15 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendprayeroffaith">LegendPrayerOfFaith</a></td>
+  <td><a href="Perks#prayer-of-faith">LegendPrayerOfFaith</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendprayerofhope">LegendPrayerOfHope</a></td>
+  <td><a href="Perks#prayer-of-hope">LegendPrayerOfHope</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendholyflame">LegendHolyFlame</a></td>
+  <td><a href="Perks#holy-flame">LegendHolyFlame</a></td>
 </tr>
 </tbody></table>
 
@@ -703,7 +703,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistfarmhand">LegendSpecialistFarmhand</a></td>
+  <td><a href="Perks#hay-baling">LegendSpecialistFarmhand</a></td>
 </tr>
 </tbody></table>
 
@@ -719,7 +719,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#fastadaption">FastAdaption</a></td>
+  <td><a href="Perks#fast-adaption">FastAdaption</a></td>
 </tr>
 <tr align="center">
   <td>1</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendtacticalmaneuvers">LegendTacticalManeuvers</a></td>
+  <td><a href="Perks#tactical-maneuvers">LegendTacticalManeuvers</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -751,7 +751,7 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendathlete">LegendAthlete</a></td>
+  <td><a href="Perks#athlete">LegendAthlete</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
@@ -759,7 +759,7 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendrebound">LegendRebound</a></td>
+  <td><a href="Perks#rebound">LegendRebound</a></td>
 </tr>
 </tbody></table>
 
@@ -775,19 +775,19 @@
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specflail">SpecFlail</a></td>
+  <td><a href="Perks#spec-flail">SpecFlail</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendpushtheadvantage">LegendPushTheAdvantage</a></td>
+  <td><a href="Perks#push-the-advantage">LegendPushTheAdvantage</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#headhunter">HeadHunter</a></td>
+  <td><a href="Perks#head-hunter">HeadHunter</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#battleflow">BattleFlow</a></td>
+  <td><a href="Perks#battle-flow">BattleFlow</a></td>
 </tr>
 </tbody></table>
 
@@ -803,15 +803,15 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#battleforged">BattleForged</a></td>
+  <td><a href="Perks#battle-forged">BattleForged</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmuscularity">LegendMuscularity</a></td>
+  <td><a href="Perks#muscularity">LegendMuscularity</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendimmovableobject">LegendImmovableObject</a></td>
+  <td><a href="Perks#immovable-object">LegendImmovableObject</a></td>
 </tr>
 </tbody></table>
 
@@ -831,11 +831,11 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#holdout">HoldOut</a></td>
+  <td><a href="Perks#hold-out">HoldOut</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmuscularity">LegendMuscularity</a></td>
+  <td><a href="Perks#muscularity">LegendMuscularity</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
@@ -855,7 +855,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistgravedigger">LegendSpecialistGravedigger</a></td>
+  <td><a href="Perks#gravesman">LegendSpecialistGravedigger</a></td>
 </tr>
 </tbody></table>
 
@@ -871,15 +871,15 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendsmackdown">LegendSmackdown</a></td>
+  <td><a href="Perks#smackdown">LegendSmackdown</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#spechammer">SpecHammer</a></td>
+  <td><a href="Perks#spec-hammer">SpecHammer</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbonebreaker">LegendBoneBreaker</a></td>
+  <td><a href="Perks#bone-breaker">LegendBoneBreaker</a></td>
 </tr>
 </tbody></table>
 
@@ -903,11 +903,11 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#battleforged">BattleForged</a></td>
+  <td><a href="Perks#battle-forged">BattleForged</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendimmovableobject">LegendImmovableObject</a></td>
+  <td><a href="Perks#immovable-object">LegendImmovableObject</a></td>
 </tr>
 </tbody></table>
 
@@ -923,7 +923,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistherbalist">LegendSpecialistHerbalist</a></td>
+  <td><a href="Perks#harvest-twist">LegendSpecialistHerbalist</a></td>
 </tr>
 </tbody></table>
 
@@ -939,15 +939,15 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legenddogwhisperer">LegendDogWhisperer</a></td>
+  <td><a href="Perks#dog-whisperer">LegendDogWhisperer</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legenddoghandling">LegendDogHandling</a></td>
+  <td><a href="Perks#dog-handling">LegendDogHandling</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendpackleader">LegendPackLeader</a></td>
+  <td><a href="Perks#pack-leader">LegendPackLeader</a></td>
 </tr>
 </tbody></table>
 
@@ -963,19 +963,19 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendmanipulative">LegendManipulative</a></td>
+  <td><a href="Perks#manipulative">LegendManipulative</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendstupefy">LegendStupefy</a></td>
+  <td><a href="Perks#stupefy">LegendStupefy</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendterrifyingvisage">LegendTerrifyingVisage</a></td>
+  <td><a href="Perks#terrifying-visage">LegendTerrifyingVisage</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendparalyze">LegendParalyze</a></td>
+  <td><a href="Perks#paralyze">LegendParalyze</a></td>
 </tr>
 </tbody></table>
 
@@ -991,11 +991,11 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendlionheart">LegendLionheart</a></td>
+  <td><a href="Perks#lionheart">LegendLionheart</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendbattleheart">LegendBattleheart</a></td>
+  <td><a href="Perks#battleheart">LegendBattleheart</a></td>
 </tr>
 </tbody></table>
 
@@ -1011,7 +1011,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistinquisition">LegendSpecialistInquisition</a></td>
+  <td><a href="Perks#trial-for-witchcraft">LegendSpecialistInquisition</a></td>
 </tr>
 </tbody></table>
 
@@ -1027,19 +1027,19 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#rallythetroops">RallyTheTroops</a></td>
+  <td><a href="Perks#rally-the-troops">RallyTheTroops</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#taunt">Taunt</a></td>
+  <td><a href="Perks#battlefield-control">Taunt</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#inspiringpresence">InspiringPresence</a></td>
+  <td><a href="Perks#inspiring-presence">InspiringPresence</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendinspire">LegendInspire</a></td>
+  <td><a href="Perks#inspire">LegendInspire</a></td>
 </tr>
 </tbody></table>
 
@@ -1063,11 +1063,11 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendpromisedpotential">LegendPromisedPotential</a></td>
+  <td><a href="Perks#promised-potential">LegendPromisedPotential</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendmindoverbody">LegendMindOverBody</a></td>
+  <td><a href="Perks#mind-over-body">LegendMindOverBody</a></td>
 </tr>
 </tbody></table>
 
@@ -1083,7 +1083,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistinventor">LegendSpecialistInventor</a></td>
+  <td><a href="Perks#inventor\'s-armaments">LegendSpecialistInventor</a></td>
 </tr>
 </tbody></table>
 
@@ -1099,27 +1099,27 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendleap">LegendLeap</a></td>
+  <td><a href="Perks#leap">LegendLeap</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendhairsplitter">LegendHairSplitter</a></td>
+  <td><a href="Perks#hair-splitter">LegendHairSplitter</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendtacticalmaneuvers">LegendTacticalManeuvers</a></td>
+  <td><a href="Perks#tactical-maneuvers">LegendTacticalManeuvers</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendtwirl">LegendTwirl</a></td>
+  <td><a href="Perks#twirl">LegendTwirl</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbackflip">LegendBackflip</a></td>
+  <td><a href="Perks#backflip">LegendBackflip</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendtumble">LegendTumble</a></td>
+  <td><a href="Perks#tumble">LegendTumble</a></td>
 </tr>
 </tbody></table>
 
@@ -1135,11 +1135,11 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistprisoner">LegendSpecialistPrisoner</a></td>
+  <td><a href="Perks#prisoners-rush">LegendSpecialistPrisoner</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendassassinate">LegendAssassinate</a></td>
+  <td><a href="Perks#assassinate">LegendAssassinate</a></td>
 </tr>
 </tbody></table>
 
@@ -1159,19 +1159,19 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendonslaught">LegendOnslaught</a></td>
+  <td><a href="Perks#onslaught">LegendOnslaught</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendwideswings">LegendWideSwings</a></td>
+  <td><a href="Perks#wide-swings">LegendWideSwings</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendsecondwind">LegendSecondWind</a></td>
+  <td><a href="Perks#second-wind">LegendSecondWind</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmuscularity">LegendMuscularity</a></td>
+  <td><a href="Perks#muscularity">LegendMuscularity</a></td>
 </tr>
 </tbody></table>
 
@@ -1187,27 +1187,27 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendbacktobasics">LegendBackToBasics</a></td>
+  <td><a href="Perks#back-to-basics">LegendBackToBasics</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#inspiringpresence">InspiringPresence</a></td>
+  <td><a href="Perks#inspiring-presence">InspiringPresence</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendholdtheline">LegendHoldTheLine</a></td>
+  <td><a href="Perks#hold-the-line">LegendHoldTheLine</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendshieldsup">LegendShieldsUp</a></td>
+  <td><a href="Perks#shields-up!">LegendShieldsUp</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendpushforward">LegendPushForward</a></td>
+  <td><a href="Perks#push-forward">LegendPushForward</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendinspire">LegendInspire</a></td>
+  <td><a href="Perks#inspire">LegendInspire</a></td>
 </tr>
 </tbody></table>
 
@@ -1231,7 +1231,7 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#steelbrow">SteelBrow</a></td>
+  <td><a href="Perks#steel-brow">SteelBrow</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -1251,15 +1251,15 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendonslaught">LegendOnslaught</a></td>
+  <td><a href="Perks#onslaught">LegendOnslaught</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specmace">SpecMace</a></td>
+  <td><a href="Perks#spec-mace">SpecMace</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendpushtheadvantage">LegendPushTheAdvantage</a></td>
+  <td><a href="Perks#push-the-advantage">LegendPushTheAdvantage</a></td>
 </tr>
 </tbody></table>
 
@@ -1275,23 +1275,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendneardeathexperience">LegendNearDeathExperience</a></td>
+  <td><a href="Perks#near-death-experience">LegendNearDeathExperience</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#taunt">Taunt</a></td>
+  <td><a href="Perks#battlefield-control">Taunt</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#lonewolf">LoneWolf</a></td>
+  <td><a href="Perks#lone-wolf">LoneWolf</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendvengeance">LegendVengeance</a></td>
+  <td><a href="Perks#vengeance">LegendVengeance</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendlaststand">LegendLastStand</a></td>
+  <td><a href="Perks#last-stand">LegendLastStand</a></td>
 </tr>
 </tbody></table>
 
@@ -1307,19 +1307,19 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendbalance">LegendBalance</a></td>
+  <td><a href="Perks#balance">LegendBalance</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendperfectfit">LegendPerfectFit</a></td>
+  <td><a href="Perks#perfect-fit">LegendPerfectFit</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendlithe">LegendLithe</a></td>
+  <td><a href="Perks#lithe">LegendLithe</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendswagger">LegendSwagger</a></td>
+  <td><a href="Perks#swagger">LegendSwagger</a></td>
 </tr>
 </tbody></table>
 
@@ -1335,7 +1335,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistmilitia">LegendSpecialistMilitia</a></td>
+  <td><a href="Perks#militia-practice">LegendSpecialistMilitia</a></td>
 </tr>
 </tbody></table>
 
@@ -1351,11 +1351,11 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistminer">LegendSpecialistMiner</a></td>
+  <td><a href="Perks#miners-strikes">LegendSpecialistMiner</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendsmackdown">LegendSmackdown</a></td>
+  <td><a href="Perks#smackdown">LegendSmackdown</a></td>
 </tr>
 </tbody></table>
 
@@ -1371,15 +1371,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#quickhands">QuickHands</a></td>
+  <td><a href="Perks#quick-hands">QuickHands</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendnetcasting">LegendNetCasting</a></td>
+  <td><a href="Perks#net-casting">LegendNetCasting</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmasterynets">LegendMasteryNets</a></td>
+  <td><a href="Perks#net-mastery">LegendMasteryNets</a></td>
 </tr>
 </tbody></table>
 
@@ -1395,7 +1395,7 @@
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendpoisoner">LegendPoisoner</a></td>
+  <td><a href="Perks#poisoner">LegendPoisoner</a></td>
 </tr>
 </tbody></table>
 
@@ -1411,23 +1411,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendstaffspins">LegendStaffSpins</a></td>
+  <td><a href="Perks#staff-spins">LegendStaffSpins</a></td>
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legenddeflection">LegendDeflection</a></td>
+  <td><a href="Perks#deflection">LegendDeflection</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#coupdegrace">CoupDeGrace</a></td>
+  <td><a href="Perks#coup-de-grace">CoupDeGrace</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specpolearm">SpecPolearm</a></td>
+  <td><a href="Perks#spec-polearm">SpecPolearm</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#reachadvantage">ReachAdvantage</a></td>
+  <td><a href="Perks#reach-advantage">ReachAdvantage</a></td>
 </tr>
 </tbody></table>
 
@@ -1443,7 +1443,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistraider">LegendSpecialistRaider</a></td>
+  <td><a href="Perks#marauder\'s-edge">LegendSpecialistRaider</a></td>
 </tr>
 </tbody></table>
 
@@ -1467,7 +1467,7 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendballistics">LegendBallistics</a></td>
+  <td><a href="Perks#ballistics">LegendBallistics</a></td>
 </tr>
 </tbody></table>
 
@@ -1483,31 +1483,31 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendsummonhound">LegendSummonHound</a></td>
+  <td><a href="Perks#summon-hound">LegendSummonHound</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendnightvision">LegendNightvision</a></td>
+  <td><a href="Perks#nightvision">LegendNightvision</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendsummonfalcon">LegendSummonFalcon</a></td>
+  <td><a href="Perks#summon-falcon">LegendSummonFalcon</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#devastatingstrikes">DevastatingStrikes</a></td>
+  <td><a href="Perks#devastating-strikes">DevastatingStrikes</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendpoisoner">LegendPoisoner</a></td>
+  <td><a href="Perks#poisoner">LegendPoisoner</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendsummonwolf">LegendSummonWolf</a></td>
+  <td><a href="Perks#summon-wolf">LegendSummonWolf</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendbiggamehunter">LegendBigGameHunter</a></td>
+  <td><a href="Perks#big-game-hunter">LegendBigGameHunter</a></td>
 </tr>
 </tbody></table>
 
@@ -1523,7 +1523,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistreaper">LegendSpecialistReaper</a></td>
+  <td><a href="Perks#harvest-swathes">LegendSpecialistReaper</a></td>
 </tr>
 </tbody></table>
 
@@ -1539,35 +1539,35 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendmagicmissile">LegendMagicMissile</a></td>
+  <td><a href="Perks#magic-missile">LegendMagicMissile</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmagicmissilefocus">LegendMagicMissileFocus</a></td>
+  <td><a href="Perks#magic-missile-focus">LegendMagicMissileFocus</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendchainlightning">LegendChainLightning</a></td>
+  <td><a href="Perks#chain-lightning">LegendChainLightning</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendslumber">LegendSlumber</a></td>
+  <td><a href="Perks#slumber">LegendSlumber</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendlevitate">LegendLevitate</a></td>
+  <td><a href="Perks#levitate">LegendLevitate</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendscry">LegendScry</a></td>
+  <td><a href="Perks#scry">LegendScry</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmasterymagicmissile">LegendMasteryMagicMissile</a></td>
+  <td><a href="Perks#magic-missile-mastery">LegendMasteryMagicMissile</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendfirefield">LegendFirefield</a></td>
+  <td><a href="Perks#firefield">LegendFirefield</a></td>
 </tr>
 </tbody></table>
 
@@ -1583,7 +1583,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendfeint">LegendFeint</a></td>
+  <td><a href="Perks#feint">LegendFeint</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1591,7 +1591,7 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#coupdegrace">CoupDeGrace</a></td>
+  <td><a href="Perks#coup-de-grace">CoupDeGrace</a></td>
 </tr>
 </tbody></table>
 
@@ -1607,7 +1607,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistsharpshooter">LegendSpecialistSharpshooter</a></td>
+  <td><a href="Perks#death-from-above">LegendSpecialistSharpshooter</a></td>
 </tr>
 </tbody></table>
 
@@ -1623,15 +1623,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#shieldbash">ShieldBash</a></td>
+  <td><a href="Perks#shield-bash">ShieldBash</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#shieldexpert">ShieldExpert</a></td>
+  <td><a href="Perks#shield-expert">ShieldExpert</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendreturnfavor">LegendReturnFavor</a></td>
+  <td><a href="Perks#return-favor">LegendReturnFavor</a></td>
 </tr>
 </tbody></table>
 
@@ -1647,7 +1647,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistpoacher">LegendSpecialistPoacher</a></td>
+  <td><a href="Perks#poachers-arm">LegendSpecialistPoacher</a></td>
 </tr>
 </tbody></table>
 
@@ -1663,7 +1663,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistshepherd">LegendSpecialistShepherd</a></td>
+  <td><a href="Perks#shepherd\'s-signature">LegendSpecialistShepherd</a></td>
 </tr>
 </tbody></table>
 
@@ -1679,19 +1679,19 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendanchor">LegendAnchor</a></td>
+  <td><a href="Perks#anchor">LegendAnchor</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendwindreader">LegendWindReader</a></td>
+  <td><a href="Perks#wind-reader">LegendWindReader</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmasteryslings">LegendMasterySlings</a></td>
+  <td><a href="Perks#sling-mastery">LegendMasterySlings</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbarrage">LegendBarrage</a></td>
+  <td><a href="Perks#barrage">LegendBarrage</a></td>
 </tr>
 </tbody></table>
 
@@ -1707,23 +1707,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendwither">LegendWither</a></td>
+  <td><a href="Perks#wither">LegendWither</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendrust">LegendRust</a></td>
+  <td><a href="Perks#rust">LegendRust</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendinsectswarm">LegendInsectSwarm</a></td>
+  <td><a href="Perks#insect-swarm">LegendInsectSwarm</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legenddrainingtouch">LegendDrainingTouch</a></td>
+  <td><a href="Perks#draining-touch">LegendDrainingTouch</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendmiasma">LegendMiasma</a></td>
+  <td><a href="Perks#miasma">LegendMiasma</a></td>
 </tr>
 </tbody></table>
 
@@ -1739,11 +1739,11 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendbacktobasics">LegendBackToBasics</a></td>
+  <td><a href="Perks#back-to-basics">LegendBackToBasics</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendtacticalmaneuvers">LegendTacticalManeuvers</a></td>
+  <td><a href="Perks#tactical-maneuvers">LegendTacticalManeuvers</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
@@ -1767,15 +1767,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendspearwaller">LegendSpearwaller</a></td>
+  <td><a href="Perks#spearwaller">LegendSpearwaller</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specspear">SpecSpear</a></td>
+  <td><a href="Perks#spec-spear">SpecSpear</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendthrustmaster">LegendThrustMaster</a></td>
+  <td><a href="Perks#thrust-master">LegendThrustMaster</a></td>
 </tr>
 </tbody></table>
 
@@ -1791,7 +1791,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistspearfisher">LegendSpecialistSpearfisher</a></td>
+  <td><a href="Perks#tip-of-the-fisherman">LegendSpecialistSpearfisher</a></td>
 </tr>
 </tbody></table>
 
@@ -1807,7 +1807,7 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legenddeflection">LegendDeflection</a></td>
+  <td><a href="Perks#deflection">LegendDeflection</a></td>
 </tr>
 </tbody></table>
 
@@ -1823,11 +1823,11 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legenddeflection">LegendDeflection</a></td>
+  <td><a href="Perks#deflection">LegendDeflection</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmasterymagicstaff">LegendMasteryMagicStaff</a></td>
+  <td><a href="Perks#magic-staff-mastery">LegendMasteryMagicStaff</a></td>
 </tr>
 </tbody></table>
 
@@ -1847,11 +1847,11 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#fortifiedmind">FortifiedMind</a></td>
+  <td><a href="Perks#fortified-mind">FortifiedMind</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendrebound">LegendRebound</a></td>
+  <td><a href="Perks#rebound">LegendRebound</a></td>
 </tr>
 </tbody></table>
 
@@ -1867,15 +1867,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendfeint">LegendFeint</a></td>
+  <td><a href="Perks#feint">LegendFeint</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specsword">SpecSword</a></td>
+  <td><a href="Perks#spec-sword">SpecSword</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbackswing">LegendBackswing</a></td>
+  <td><a href="Perks#backswing">LegendBackswing</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
@@ -1895,7 +1895,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistbodyguard">LegendSpecialistBodyguard</a></td>
+  <td><a href="Perks#schwertkampfer">LegendSpecialistBodyguard</a></td>
 </tr>
 </tbody></table>
 
@@ -1911,15 +1911,15 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#ninelives">NineLives</a></td>
+  <td><a href="Perks#nine-lives">NineLives</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendrecuperation">LegendRecuperation</a></td>
+  <td><a href="Perks#recuperation">LegendRecuperation</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#holdout">HoldOut</a></td>
+  <td><a href="Perks#hold-out">HoldOut</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
@@ -1939,23 +1939,23 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#quickhands">QuickHands</a></td>
+  <td><a href="Perks#quick-hands">QuickHands</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendversatile">LegendVersatile</a></td>
+  <td><a href="Perks#versatile">LegendVersatile</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#specthrowing">SpecThrowing</a></td>
+  <td><a href="Perks#spec-throwing">SpecThrowing</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendfirstblood">LegendFirstBlood</a></td>
+  <td><a href="Perks#first-blood">LegendFirstBlood</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendpointblank">LegendPointBlank</a></td>
+  <td><a href="Perks#point-blank">LegendPointBlank</a></td>
 </tr>
 </tbody></table>
 
@@ -1971,19 +1971,19 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#underdog">Underdog</a></td>
+  <td><a href="Perks#ironside">Underdog</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendtacticalmaneuvers">LegendTacticalManeuvers</a></td>
+  <td><a href="Perks#tactical-maneuvers">LegendTacticalManeuvers</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendunderdog">LegendUnderdog</a></td>
+  <td><a href="Perks#underdog">LegendUnderdog</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendprepared">LegendPrepared</a></td>
+  <td><a href="Perks#prepared">LegendPrepared</a></td>
 </tr>
 </tbody></table>
 
@@ -1999,7 +1999,7 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendfashionable">LegendFashionable</a></td>
+  <td><a href="Perks#fashionable">LegendFashionable</a></td>
 </tr>
 </tbody></table>
 
@@ -2015,23 +2015,23 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendambidextrous">LegendAmbidextrous</a></td>
+  <td><a href="Perks#ambidextrous">LegendAmbidextrous</a></td>
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendpugilist">LegendPugilist</a></td>
+  <td><a href="Perks#pugilist">LegendPugilist</a></td>
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendgrappler">LegendGrappler</a></td>
+  <td><a href="Perks#grappler">LegendGrappler</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendmasteryunarmed">LegendMasteryUnarmed</a></td>
+  <td><a href="Perks#unarmed-mastery">LegendMasteryUnarmed</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendpummelintosubmission">LegendPummelIntoSubmission</a></td>
+  <td><a href="Perks#pummel-into-submission">LegendPummelIntoSubmission</a></td>
 </tr>
 </tbody></table>
 
@@ -2047,19 +2047,19 @@
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendvalachantsenses">LegendValaChantSenses</a></td>
+  <td><a href="Perks#heightened-senses-(chant)">LegendValaChantSenses</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendvalachantmastery">LegendValaChantMastery</a></td>
+  <td><a href="Perks#chanting-mastery">LegendValaChantMastery</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendvalachantdisharmony">LegendValaChantDisharmony</a></td>
+  <td><a href="Perks#disharmony-(chant)">LegendValaChantDisharmony</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendvalachantfury">LegendValaChantFury</a></td>
+  <td><a href="Perks#fury-(chant)">LegendValaChantFury</a></td>
 </tr>
 </tbody></table>
 
@@ -2087,15 +2087,15 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendvalawarden">LegendValaWarden</a></td>
+  <td><a href="Perks#warden">LegendValaWarden</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendvalapremonition">LegendValaPremonition</a></td>
+  <td><a href="Perks#premonition">LegendValaPremonition</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendvalaspiritualbond">LegendValaSpiritualBond</a></td>
+  <td><a href="Perks#spiritual-bond">LegendValaSpiritualBond</a></td>
 </tr>
 </tbody></table>
 
@@ -2111,15 +2111,15 @@
 </tr>
 <tr align="center">
   <td>2</td>
-  <td><a href="Perks#legendvalatrancemalevolent">LegendValaTranceMalevolent</a></td>
+  <td><a href="Perks#malevolent-spirits-(trance)">LegendValaTranceMalevolent</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendvalatrancemastery">LegendValaTranceMastery</a></td>
+  <td><a href="Perks#trance-mastery">LegendValaTranceMastery</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendvalathreads">LegendValaThreads</a></td>
+  <td><a href="Perks#threads-of-fate">LegendValaThreads</a></td>
 </tr>
 </tbody></table>
 
@@ -2135,19 +2135,19 @@
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendcarnage">LegendCarnage</a></td>
+  <td><a href="Perks#carnage">LegendCarnage</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendgruesomefeast">LegendGruesomeFeast</a></td>
+  <td><a href="Perks#gruesome-feast">LegendGruesomeFeast</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendbloodbath">LegendBloodbath</a></td>
+  <td><a href="Perks#bloodbath">LegendBloodbath</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legenddarkflight">LegendDarkflight</a></td>
+  <td><a href="Perks#darkflight">LegendDarkflight</a></td>
 </tr>
 </tbody></table>
 
@@ -2163,7 +2163,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#cripplingstrikes">CripplingStrikes</a></td>
+  <td><a href="Perks#crippling-strikes">CripplingStrikes</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
@@ -2171,7 +2171,7 @@
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendassuredconquest">LegendAssuredConquest</a></td>
+  <td><a href="Perks#assured-conquest">LegendAssuredConquest</a></td>
 </tr>
 </tbody></table>
 
@@ -2187,7 +2187,7 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendspecialistwoodsman">LegendSpecialistWoodsman</a></td>
+  <td><a href="Perks#woodsman\'s-cuts">LegendSpecialistWoodsman</a></td>
 </tr>
 </tbody></table>
 
@@ -2203,26 +2203,26 @@
 </tr>
 <tr align="center">
   <td>1</td>
-  <td><a href="Perks#legendmoldcarrion">LegendMoldCarrion</a></td>
+  <td><a href="Perks#mold-carrion">LegendMoldCarrion</a></td>
 </tr>
 <tr align="center">
   <td>3</td>
-  <td><a href="Perks#legendfashionbody">LegendFashionBody</a></td>
+  <td><a href="Perks#fashion-body">LegendFashionBody</a></td>
 </tr>
 <tr align="center">
   <td>4</td>
-  <td><a href="Perks#legendextendedaura">LegendExtendedAura</a></td>
+  <td><a href="Perks#extended-aura">LegendExtendedAura</a></td>
 </tr>
 <tr align="center">
   <td>5</td>
-  <td><a href="Perks#legendreclamation">LegendReclamation</a></td>
+  <td><a href="Perks#reclamation">LegendReclamation</a></td>
 </tr>
 <tr align="center">
   <td>6</td>
-  <td><a href="Perks#legendviolentdecomposition">LegendViolentDecomposition</a></td>
+  <td><a href="Perks#violent-decomposition">LegendViolentDecomposition</a></td>
 </tr>
 <tr align="center">
   <td>7</td>
-  <td><a href="Perks#legendremakeman">LegendRemakeMan</a></td>
+  <td><a href="Perks#remake-man">LegendRemakeMan</a></td>
 </tr>
 </tbody></table>
