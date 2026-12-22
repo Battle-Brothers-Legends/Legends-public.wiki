@@ -12,7 +12,7 @@
 
 ## How to install
 
-* Legends version 19.1 and beyond **ONLY** works with Vanilla 1.5.1 and above. We are not supporting old versions and make sure you're not on a beta channel before going forward.
+* Legends version 20.0 and beyond **ONLY** works with Vanilla 1.5.2.3 and above. We are not supporting old versions and make sure you're not on a beta channel before going forward.
 
 ![image](https://github.com/user-attachments/assets/f7a8208b-c3a2-4991-9d89-f872fe21bda8)
 
