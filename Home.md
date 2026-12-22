@@ -11,11 +11,13 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 * [Latest Release Download Location](https://github.com/Battle-Brothers-Legends/Legends-public/releases/latest) 
 * [Nexus page](https://www.nexusmods.com/battlebrothers/mods/60)
 * [Installation guide](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide)
-* [Report a bug or make a suggestion](https://github.com/Battle-Brothers-Legends/Legends-public/issues) - can also do this in the official discord
-* [Compatibility document](https://docs.google.com/spreadsheets/d/1TVudYJBl65IvFnF8j8yMuU2Ij5OY9ig7kl8tYO3Waqo/edit?gid=0#gid=0) - this is being phased out by the Legends Compat Check mod, but it might prove helpful to find compatible mods faster
-* [Official Legends Mod Discord](https://discord.gg/a9MmzEDhE8) - If you enjoy chatting about Battle Brothers and the Legends Mod, receive fast bug support and have access to our collection of submods - join the discord.
-* [Official Legends Wiki](https://legendmod.fandom.com/wiki/Legendmod_Wiki)
+* [Official Legends Mod Discord](https://discord.gg/a9MmzEDhE8) - Main place where the Legends community interacts with each other. If you enjoy chatting about Battle Brothers and the Legends Mod, receive quick support and have access to our collection of submods - join the discord.
 * [Recommended Mods](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Recommended-Mods)
+* [Report a bug or make a suggestion](https://github.com/Battle-Brothers-Legends/Legends-public/issues) - can also do this in the official Discord
+* [Compatibility document](https://docs.google.com/spreadsheets/d/1TVudYJBl65IvFnF8j8yMuU2Ij5OY9ig7kl8tYO3Waqo/edit?gid=0#gid=0) - this is being phased out by the Legends Compat Check mod, but it might prove helpful to find compatible mods faster
+
+* [Old Legends Wiki](https://legendmod.fandom.com/wiki/Legendmod_Wiki)
+
 
 ## Overview of features
 
@@ -24,21 +26,28 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 * Battle sisters with new faces, bodies, clothes, hair, jewelry and events
 * Layered armor system allows millions of outfits, allowing for both dripping out your company and min-maxing gear
 * Adds dozens of new custom armors and helmets
-* Interchangeable vanity layers and new colour variants
-* A barber (plastic surgeon) in your camp to customize your brothers and repaint their gear without needing paint sets 
+* Interchangeable vanity layers with plenty of colour variants
+* A barber and a painter in your camp to customize your brothers and repaint their gear without needing paint sets 
 
 ### Dynamic Perks  
-* Hundreds of new perks sorted into perk groups
-* Cloth and Medium armor types to compliment Nimble and Battleforged
+* Hundreds of new perks sorted into perk trees
+* Set perk trees per background together with partial tree randomization 
+* Lithe - medium armor type to compliment Nimble and Battleforged
 * Viable Unarmed combat builds that aren't simply about punching
 * Exhaustive perk tooltip descriptions, so you don't second guess your choices
 * Customized perk groups for an assortment of specialized backgrounds like assassins, bards, monks and more
 * Every recruit is unique, with a variety of ways to build up your recruits and their place in the company
 
+### Profession System
+* Secondary tree next to the Perks system which allows customization of the economy management
+* Set profession trees per background together with partial tree randomization
+* Customize the way you want to play and interact with the economy
+
 ### New Enemies 
 * Legendary beasts to hunt, perks, contracts, trophies and rewards to unlock 
-* Dozens of powerful new enemies like hulking Orc Behemoths, Winselmutters, Necrosavant Lords
-* Legendary locations, ancient temples, a grand tournament with procedural arena battles. 
+* Dozens of powerful new enemies like hulking Orc Tyrants, Goblin Tribe Defenders, Hollenhunds and Necrosavant Lords
+* Threat scaling with the distance with difficult challenges awaiting away from civiliaztion
+* Revised legendary locations and a new Ancient Pyramid with mummies
 
 ### New Origins
 * Vanilla scenarios enhanced with new perks, equipment, backgrounds and events
@@ -48,14 +57,18 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 ### Company management
 * Save your troops into formations of up to 27 mercenaries and be able to take up to 22 of them in battle
 * New camping system for hunting, gathering, crafting, salvaging and training
-* Non-combat reserve backgrounds with powerful abilities and special perks
 
 ### New gear
-* Dozens of new weapons, halberds, estocs, glaives, staves, orc weapons, tools, instruments, and more.
+* Dozens of new weapons, halberds, zweihanders, glaives, staves, orc weapons, barbarian weapons, tools, instruments, and more.
 * Unarmed accessories 
-* Tower shields, parrying daggers, buckler and shield rework
+* Shields and secondary effects granting the Block mechanic
+* Tower shields and bucklers
 * Craftable legendary items, potions, armor, weapons and shields
 * Rare rune stones that add powerful upgrades to your items.
+
+### Quality of life
+* Many of the most popular features built into the mod and tailored to work best with the other features
+* Includes automated inventory management, perk planning, pauses, extra quick and autosave slots and more
 
 ### Dynamic world
 * In game sliders to control world size, game speed, cities, factions, oceans and difficulty
@@ -71,25 +84,27 @@ If you're already familiar with Legends, then you can jump to one of these helpf
 - *Poss* - Lead experience designer, art, sound, perks, backgrounds, skills, events, effects, writing
 
 #### Key contributors
-- *Mercury* - programing
 - *Luftwaffle* - programming, writing, balance, art
+- *Emo Used HM01* - programming, art, support
+- *Breaky* - programming, support
+- *chopeks* - programming, support
+- *Son of Satan* - programming
+- *Hanter* - programming
+- *Narkh* - programming, art, support
+- *Evie Nekomancer* ꜀(^. .^꜀ )꜆੭ - art
+- *Ivan* - art
+- *Kamy* - art
+- *Misha* - art
+
+#### Previous Contributors
+- *Mercury* - programing
 - *NgGH707* - programming, support
 - *Sato* - programming
 - *Abysscrane* - programming
 - *WNTR Jimmy* - programming
-- *Emo Used HM01* - programming, art
 - *Koltira* - programming
-- *Breaky* - programming, support
-- *chopeks* - programming, support
-- *Son of Satan* - programming
 - *Olve* - art
 - *Shiro* - art
-- *Evie Nekomancer* ꜀(^. .^꜀ )꜆੭ - art
-- *Ivan* - art
-- *Hanter* - programming
-- *Narkh* - art
-
-#### Previous Contributors
 - *James Luong* - programming
 - *Vazl* - vala, backgrounds, rune system, events
 - *Karl* - Character art, enemies, armor, weapons, items
