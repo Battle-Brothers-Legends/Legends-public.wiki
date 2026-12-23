@@ -17,7 +17,7 @@ The subject of recommended mods is entirely subjective but we have a good select
 * [PoV](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_PoV) - navigate to their discord for info 
 
 ## Items
-* [Chu-ko-nu](https://www.nexusmods.com/battlebrothers/mods/800)
+* [Chu-ko-nu](https://github.com/Battle-Brothers-Legends/Chukonu-Legends/releases) - [original upload and vanilla version](https://www.nexusmods.com/battlebrothers/mods/800)
 * [Matchlocks Updated](https://www.nexusmods.com/battlebrothers/mods/630)
 
 ## UI and cosmetic
